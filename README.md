@@ -11,7 +11,7 @@
 | CLWD | Парные изображения, маска водяного знака и карта непрозрачности при наличии. | [WDNet](https://github.com/MRUIL/WDNet) |
 | OTR | Парные изображения с синтетически нанесённым текстом. Маска строится по точному отличию от чистого PNG. Срезы `OTR_hard` и `OTR_easy` оцениваем отдельно. | [OTR](https://huggingface.co/datasets/cyberagent/OTR) |
 | Visible Watermark PITA | Размеченные прямоугольники для визуальной проверки. Чистые эталоны не опубликованы. | [Visible Watermark PITA](https://huggingface.co/datasets/bastienp/visible-watermark-pita) |
-| Синтетика объявлений | Кириллические оверлеи с разной непрозрачностью поверх разрешённых фото объявлений, с точной маской и чистым эталоном. Правила Avito Demand Prediction ограничивают использование конкурсных файлов целями соревнования. | [Правила Avito Demand Prediction](https://www.kaggle.com/competitions/avito-demand-prediction/rules) |
+| ABO-RU | Товарные фото Amazon.com из Amazon Berkeley Objects обрезаны, приведены к 512 × 512 и дополнены кириллическим текстом. Скрипт также принимает разрешённые фото объявлений. Правила Avito Demand Prediction ограничивают использование конкурсных файлов целями соревнования. | [ABO](https://amazon-berkeley-objects.s3.amazonaws.com/index.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [правила Avito Demand Prediction](https://www.kaggle.com/competitions/avito-demand-prediction/rules) |
 
 Подготовка сохраняет PNG и `manifest.jsonl`. Строка содержит уникальный `id`, `dataset`, `split`, `source_id` и пути `input`, `target`, `mask`. Относительные пути считаются от папки манифеста. Белый пиксель в `mask` обозначает зону восстановления, `target: null` обозначает отсутствие эталона. Поле `alpha` хранит карту непрозрачности, если она доступна. Данные, веса и PNG с предсказаниями лежат вне Git.
 
@@ -27,44 +27,77 @@ python -m pip install -r requirements.txt
 ```
 
 ```bash
-python data/prepare.py otr --split OTR_hard --limit 24 --output data/prepared/OTR_hard
-python data/prepare.py otr --split OTR_easy --limit 24 --output data/prepared/OTR_easy
-python data/prepare.py pita --limit 12 --output data/prepared/pita
-python data/prepare.py clwd --download --split test --limit 24 --output data/prepared/clwd
-python data/prepare.py avito --source /path/to/allowed-listing-photos --font /path/to/cyrillic.ttf \
-  --limit 24 --output data/prepared/avito
+python data/prepare.py otr --viewer --split OTR_hard --limit 24 --output data/prepared/otr-hard-24
+python data/prepare.py otr --viewer --split OTR_easy --limit 24 --output data/prepared/otr-easy-24
+python data/prepare.py pita --viewer --limit 12 --output data/prepared/pita
+python data/prepare.py clwd --download --split test --limit 24 --output data/prepared/clwd-test-24
+python data/prepare.py avito --download --font /path/to/DejaVuSans.ttf \
+  --limit 24 --output data/prepared/abo-ru-dejavu
 ```
 
-Для CLWD нужен системный `bsdtar`. Опция `--source` принимает распакованный корень CLWD, локальный Parquet для OTR/PITA или папку либо ZIP с фотографиями для синтетики объявлений. `--limit` ограничивает объём подготовки. Для быстрой проверки формата есть `python data/prepare.py smoke --limit 8 --output data/prepared/smoke`.
+Для CLWD нужен системный `bsdtar`. Для своих фото с кириллическим оверлеем укажите `avito --source /path/to/allowed-listing-photos` с папкой или ZIP и шрифтом с кириллицей. `--source` также принимает распакованный корень CLWD или локальный Parquet для OTR/PITA. `--viewer` быстро забирает начало сплита, пропуская пустые маски. Для полной подготовки через Parquet опустите `--viewer` и `--limit`. Для быстрой проверки формата есть `python data/prepare.py smoke --limit 8 --output data/prepared/smoke`.
+
+Для ABO-RU в пилоте использован DejaVu Sans 2.37. Контрольная сумма файла шрифта записана с результатами. Состав общего манифеста соответствует порядку ниже.
+
+```bash
+python - <<'PY'
+import json
+from pathlib import Path
+
+root = Path("data/prepared")
+subsets = ("otr-hard-24", "otr-easy-24", "clwd-test-24", "abo-ru-dejavu", "pita")
+with (root / "benchmark.jsonl").open("w", encoding="utf-8") as output:
+    for subset in subsets:
+        for line in (root / subset / "manifest.jsonl").read_text().splitlines():
+            sample = json.loads(line)
+            for field in ("input", "target", "mask", "alpha"):
+                if sample.get(field):
+                    sample[field] = str(Path(subset) / sample[field])
+            output.write(json.dumps(sample, ensure_ascii=False) + "\n")
+PY
+```
 
 ### Бейзлайны
 
 | Модель | Предобученная версия | Параметры по умолчанию |
 | --- | --- | --- |
 | LaMa | [Big LaMa, TorchScript](https://github.com/enesmsahin/simple-lama-inpainting/releases/tag/v0.1.0), [статья](https://arxiv.org/abs/2109.07161) | FP32, один проход |
-| SDXL-Inpainting | [SDXL 1.0 Inpainting 0.1](https://huggingface.co/diffusers/stable-diffusion-xl-1.0-inpainting-0.1) | FP16, 20 шагов планировщика, strength 0.99, CFG 8 |
+| SDXL-Inpainting | [SDXL 1.0 Inpainting 0.1](https://huggingface.co/diffusers/stable-diffusion-xl-1.0-inpainting-0.1) | FP16, 20 запрошенных шагов Euler, 19 фактических при strength 0.99, CFG 8 |
 | BrushNet | [Segmentation-mask BrushNet](https://huggingface.co/spaces/TencentARC/BrushNet/tree/main/data/ckpt/segmentation_mask_brushnet_ckpt) + [SD 1.5](https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5), [статья](https://arxiv.org/abs/2403.06976) | FP16, 50 шагов UniPC, CFG 7.5 |
 | SDXL-Turbo | [SDXL-Turbo](https://huggingface.co/stabilityai/sdxl-turbo) через SDXL inpainting pipeline с 4-канальным UNet | FP16, 4 шага, strength 1, CFG 0 |
 
-Три диффузионных бейзлайна получают одну и ту же текстовую подсказку `natural photo, clean background`. Turbo использует штатный inpainting-режим с подстановкой известных латентов на каждом шаге. Для всех методов длинная сторона модели составляет 512 px, пропорции изображения сохраняются. После инференса предсказание приводится к исходному размеру и вклеивается по исходной маске.
+Три диффузионных бейзлайна получают одну и ту же текстовую подсказку `natural photo, clean background`. Turbo использует штатный inpainting-режим с подстановкой известных латентов на каждом шаге. Для всех методов длинная сторона модели составляет 512 px, пропорции сохраняются, а короткая сторона дополняется до кратности 64. После инференса предсказание приводится к исходному размеру и вклеивается по исходной маске.
 
 ```bash
-manifest=data/prepared/OTR_hard/manifest.jsonl
+manifest=data/prepared/benchmark.jsonl
 for model in lama sdxl-inpaint sdxl-turbo; do
   CUDA_VISIBLE_DEVICES=0 python -m src.baselines.run --model "$model" \
-    --manifest "$manifest" --output "runs/OTR_hard/$model"
+    --manifest "$manifest" --output "runs/benchmark/$model"
 done
 ```
 
-BrushNet использует официальный форк Diffusers. Инструкции для отдельного окружения приведены ниже.
+BrushNet использует официальный форк Diffusers и совместимые версии зависимостей. Помещаем их в отдельную папку и подключаем только для этого запуска. Выходной фильтр базовой SD 1.5 отключён в офлайн-оценке, чтобы считать качество восстановленных пикселей. В первом прогоне он занулял часть предсказаний.
+
+```bash
+git clone https://github.com/TencentARC/BrushNet.git .cache/BrushNet
+git -C .cache/BrushNet checkout 0f9d9e54ca85c40a11a8f0504b4b5b2e7e8fd14d
+python -m pip install --target .cache/brush-deps --no-deps \
+  transformers==4.40.2 tokenizers==0.19.1 huggingface_hub==0.25.2 accelerate==0.31.0
+PYTHONPATH="$PWD/.cache/BrushNet/src:$PWD/.cache/brush-deps" CUDA_VISIBLE_DEVICES=1 \
+  python -m src.baselines.run --model brushnet \
+  --manifest "$manifest" --output runs/benchmark/brushnet
+```
 
 ### Оценка
 
 ```bash
-python -m src.eval --manifest "$manifest" --output runs/OTR_hard/input.json
-for model in lama sdxl-inpaint brushnet sdxl-turbo; do
-  python -m src.eval --manifest "$manifest" --predictions "runs/OTR_hard/$model" \
-    --output "runs/OTR_hard/$model/metrics.json"
+for subset in otr-hard-24 otr-easy-24 clwd-test-24 abo-ru-dejavu pita; do
+  manifest="data/prepared/$subset/manifest.jsonl"
+  python -m src.eval --manifest "$manifest" --output "runs/metrics/$subset/input.json"
+  for model in lama sdxl-inpaint brushnet sdxl-turbo; do
+    python -m src.eval --manifest "$manifest" --predictions "runs/benchmark/$model" \
+      --output "runs/metrics/$subset/$model.json"
+  done
 done
 ```
 

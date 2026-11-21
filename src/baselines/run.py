@@ -55,7 +55,8 @@ def load_brushnet(checkpoint, base, dtype):
     brushnet = BrushNetModel.from_pretrained(checkpoint, torch_dtype=dtype, use_safetensors=True)
     kwargs = {"variant": "fp16"} if dtype == torch.float16 and base == BRUSHNET_BASE else {}
     pipe = StableDiffusionBrushNetPipeline.from_pretrained(
-        base, brushnet=brushnet, torch_dtype=dtype, low_cpu_mem_usage=False, **kwargs
+        base, brushnet=brushnet, torch_dtype=dtype, low_cpu_mem_usage=False,
+        safety_checker=None, requires_safety_checker=False, **kwargs,
     )
     pipe.scheduler = UniPCMultistepScheduler.from_config(pipe.scheduler.config)
     return pipe
@@ -67,6 +68,7 @@ def load_diffusion(args, config, device):
     config["diffusers"] = __version__
     dtype = torch.float16 if device.type == "cuda" else torch.float32
     if args.model == "brushnet":
+        config["safety_checker"] = False
         pipe = load_brushnet(args.checkpoint, config["base_model"], dtype)
     else:
         from diffusers import StableDiffusionXLInpaintPipeline
