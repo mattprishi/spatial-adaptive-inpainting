@@ -5,6 +5,7 @@ import random
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import closing
 from io import BytesIO
 from itertools import islice
 from pathlib import Path, PurePosixPath
@@ -57,16 +58,35 @@ def clwd(args, rng):
 
 def hf_rows(args):
     if args.viewer:
-        return viewer_rows(args)
+        yield from viewer_rows(args)
+        return
 
-    from datasets import load_dataset
+    from pyarrow.parquet import ParquetFile
 
     if args.source:
-        return load_dataset("parquet", data_files=str(args.source), split="train", streaming=True)
-    if args.dataset == "otr":
-        return load_dataset("cyberagent/OTR", split=args.split, revision=OTR_REVISION, streaming=True)
-    path = f"hf://datasets/bastienp/visible-watermark-pita@{PITA_REVISION}/default/{args.split}/*.parquet"
-    return load_dataset("parquet", data_files=path, split="train", streaming=True)
+        files, open_file = [args.source], open
+    else:
+        from huggingface_hub import HfFileSystem
+
+        fs = HfFileSystem()
+        if args.dataset == "otr":
+            pattern = f"datasets/cyberagent/OTR@{OTR_REVISION}/data/{args.split}-*.parquet"
+        else:
+            pattern = f"datasets/bastienp/visible-watermark-pita@{PITA_REVISION}/default/{args.split}/*.parquet"
+        files, open_file = sorted(fs.glob(pattern)), fs.open
+        if not files:
+            raise FileNotFoundError(pattern)
+
+    image_fields = ("image", "gt_image") if args.dataset == "otr" else ("image",)
+    columns = ["id", *image_fields] + (["bbox"] if args.dataset == "pita" else [])
+    for path in files:
+        with open_file(path, "rb") as source, ParquetFile(source, pre_buffer=False) as parquet:
+            # Keep reads synchronous when --limit stops partway through a shard.
+            for batch in parquet.iter_batches(batch_size=16, columns=columns, use_threads=False):
+                for row in batch.to_pylist():
+                    for field in image_fields:
+                        row[field] = read_image(BytesIO(row[field]["bytes"]))
+                    yield row
 
 
 def viewer_rows(args):
@@ -100,7 +120,7 @@ def viewer_rows(args):
 
 def otr(args, _rng):
     for row in hf_rows(args):
-        image, target = row["image"].convert("RGB"), row["gt_image"].convert("RGB")
+        image, target = row["image"], row["gt_image"]
         if image.size != target.size:
             raise ValueError(f"OTR {row['id']}: source and ground truth dimensions differ")
         red, green, blue = ImageChops.difference(image, target).split()
@@ -110,7 +130,7 @@ def otr(args, _rng):
 
 def pita(args, _rng):
     for row in hf_rows(args):
-        image = row["image"].convert("RGB")
+        image = row["image"]
         x, y, width, height = row["bbox"]
         mask = Image.new("L", image.size)
         ImageDraw.Draw(mask).rectangle((
@@ -232,7 +252,7 @@ def main():
         staging.mkdir()
         for field in ("input", "target", "mask", "alpha"):
             (staging / field).mkdir()
-        with (staging / "manifest.jsonl").open("w", encoding="utf-8") as manifest:
+        with closing(rows), (staging / "manifest.jsonl").open("w", encoding="utf-8") as manifest:
             count = 0
             nonempty_rows = (row for row in rows if row[3].getbbox())
             for source_id, image, target, mask, alpha in islice(nonempty_rows, args.limit):
