@@ -1,0 +1,11 @@
+{
+  "models": [
+    "lbm",
+    "i2sb"
+  ],
+  "deferred": [
+    "flux-fill"
+  ],
+  "pretrained_and_finetuned": true,
+  "spatial_ablations_started": false
+}

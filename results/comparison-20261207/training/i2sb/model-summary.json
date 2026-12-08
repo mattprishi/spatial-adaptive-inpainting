@@ -1,0 +1,5 @@
+{
+  "model": "i2sb",
+  "trainable_parameters": 552807171,
+  "source": "MODEL_READY event in the completed server training log"
+}

@@ -1,0 +1,5478 @@
+{
+  "models": [
+    "lbm",
+    "i2sb"
+  ],
+  "deferred_models": [
+    "flux-fill"
+  ],
+  "test_rows": [
+    {
+      "stage": "pretrained",
+      "method": "brushnet",
+      "nfe": 50,
+      "key": "pretrained/brushnet",
+      "masked_psnr_db": 8.627239509762674,
+      "masked_mae": 0.25747592975191463,
+      "lpips": 0.08014311849319711,
+      "ssim": 0.9454423021525145,
+      "p50_ms": 2059.49774896726,
+      "p95_ms": 2075.2779450733215,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 1,
+      "key": "pretrained/i2sb-nfe1",
+      "masked_psnr_db": 20.70913285804349,
+      "masked_mae": 0.05833458807319403,
+      "lpips": 0.026638233834603398,
+      "ssim": 0.9776746183633804,
+      "p50_ms": 230.85731733590364,
+      "p95_ms": 237.60449746623635,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 2,
+      "key": "pretrained/i2sb-nfe2",
+      "masked_psnr_db": 20.821754461049323,
+      "masked_mae": 0.05283390548235426,
+      "lpips": 0.024360559450485653,
+      "ssim": 0.978361909588178,
+      "p50_ms": 456.0854285955429,
+      "p95_ms": 462.9669886548072,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 4,
+      "key": "pretrained/i2sb-nfe4",
+      "masked_psnr_db": 20.365515869912933,
+      "masked_mae": 0.053536489824182354,
+      "lpips": 0.02355297340731492,
+      "ssim": 0.9773651827126741,
+      "p50_ms": 907.58490934968,
+      "p95_ms": 914.7187868598849,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 8,
+      "key": "pretrained/i2sb-nfe8",
+      "masked_psnr_db": 19.828132740340127,
+      "masked_mae": 0.056282715617271606,
+      "lpips": 0.023667773865933366,
+      "ssim": 0.9759883830944697,
+      "p50_ms": 1811.0671821050346,
+      "p95_ms": 1818.742024479434,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 16,
+      "key": "pretrained/i2sb-nfe16",
+      "masked_psnr_db": 19.433747838716762,
+      "masked_mae": 0.05872094167716568,
+      "lpips": 0.024185398443023587,
+      "ssim": 0.9749094303697348,
+      "p50_ms": 3614.8863853886724,
+      "p95_ms": 3622.9620167519897,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 32,
+      "key": "pretrained/i2sb-nfe32",
+      "masked_psnr_db": 19.19760558154724,
+      "masked_mae": 0.060321104260462256,
+      "lpips": 0.02466330221163086,
+      "ssim": 0.9742297232151031,
+      "p50_ms": 7225.526655558497,
+      "p95_ms": 7235.48012287356,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "input",
+      "nfe": null,
+      "key": "pretrained/input",
+      "masked_psnr_db": 9.372348654515351,
+      "masked_mae": 0.23815285947542483,
+      "lpips": 0.07580397096580782,
+      "ssim": 0.9507657879342636,
+      "p50_ms": null,
+      "p95_ms": null,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "lama",
+      "nfe": null,
+      "key": "pretrained/lama",
+      "masked_psnr_db": 19.432673062748616,
+      "masked_mae": 0.06277150793175679,
+      "lpips": 0.02851964939206179,
+      "ssim": 0.9733214788138866,
+      "p50_ms": 26.636042166501284,
+      "p95_ms": 71.55331256799396,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 1,
+      "key": "pretrained/lbm-nfe1",
+      "masked_psnr_db": 9.775824326353366,
+      "masked_mae": 0.22541354904145314,
+      "lpips": 0.07256770596685176,
+      "ssim": 0.9510579463094473,
+      "p50_ms": 146.62666525691748,
+      "p95_ms": 160.075244680047,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 2,
+      "key": "pretrained/lbm-nfe2",
+      "masked_psnr_db": 9.651886175913692,
+      "masked_mae": 0.22892344923942196,
+      "lpips": 0.07304970264560022,
+      "ssim": 0.9509105589240789,
+      "p50_ms": 219.53666908666492,
+      "p95_ms": 230.72433047927916,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 4,
+      "key": "pretrained/lbm-nfe4",
+      "masked_psnr_db": 9.556980486788904,
+      "masked_mae": 0.2317094927711878,
+      "lpips": 0.07360074629044296,
+      "ssim": 0.9507585658381382,
+      "p50_ms": 352.84739593043923,
+      "p95_ms": 371.4690158609301,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 8,
+      "key": "pretrained/lbm-nfe8",
+      "masked_psnr_db": 9.66551261184508,
+      "masked_mae": 0.22760073061120542,
+      "lpips": 0.0726788510572381,
+      "ssim": 0.9510611041138569,
+      "p50_ms": 598.8311064429581,
+      "p95_ms": 620.3071035910398,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 16,
+      "key": "pretrained/lbm-nfe16",
+      "masked_psnr_db": 9.730759133542985,
+      "masked_mae": 0.22527549225681773,
+      "lpips": 0.07213631913631009,
+      "ssim": 0.9512215393284956,
+      "p50_ms": 1147.6843398995697,
+      "p95_ms": 1181.975091341883,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 32,
+      "key": "pretrained/lbm-nfe32",
+      "masked_psnr_db": 9.788367675763636,
+      "masked_mae": 0.2233401576328712,
+      "lpips": 0.07171394297589966,
+      "ssim": 0.9513078605135282,
+      "p50_ms": 2209.5639682374895,
+      "p95_ms": 2266.9199601281434,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "sdxl-inpaint",
+      "nfe": 20,
+      "key": "pretrained/sdxl-inpaint",
+      "masked_psnr_db": 10.258045285131981,
+      "masked_mae": 0.23159833357203752,
+      "lpips": 0.06984464985362138,
+      "ssim": 0.9492864217609167,
+      "p50_ms": 1122.6073331199586,
+      "p95_ms": 1153.2040332444012,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "pretrained",
+      "method": "sdxl-turbo",
+      "nfe": 4,
+      "key": "pretrained/sdxl-turbo",
+      "masked_psnr_db": 11.056312142030936,
+      "masked_mae": 0.19447734399000183,
+      "lpips": 0.06953600288549448,
+      "ssim": 0.9506030001988014,
+      "p50_ms": 388.1578636355698,
+      "p95_ms": 398.446906497702,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 1,
+      "key": "finetuned/i2sb-nfe1",
+      "masked_psnr_db": 22.17349096672241,
+      "masked_mae": 0.04329274920746684,
+      "lpips": 0.01880282818385126,
+      "ssim": 0.981709855919083,
+      "p50_ms": 230.47419404610991,
+      "p95_ms": 237.23192573525012,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 2,
+      "key": "finetuned/i2sb-nfe2",
+      "masked_psnr_db": 22.131613675334947,
+      "masked_mae": 0.041146325131800644,
+      "lpips": 0.017129260045606998,
+      "ssim": 0.9821008139600357,
+      "p50_ms": 456.221351865679,
+      "p95_ms": 463.03873830474913,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 4,
+      "key": "finetuned/i2sb-nfe4",
+      "masked_psnr_db": 21.575753568654893,
+      "masked_mae": 0.04308579081407515,
+      "lpips": 0.016917517318821258,
+      "ssim": 0.9809019460032383,
+      "p50_ms": 907.5465756468475,
+      "p95_ms": 914.4266851712018,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 8,
+      "key": "finetuned/i2sb-nfe8",
+      "masked_psnr_db": 20.979198817427765,
+      "masked_mae": 0.0460128658899824,
+      "lpips": 0.017201139410047972,
+      "ssim": 0.9795070036003987,
+      "p50_ms": 1810.5731518007815,
+      "p95_ms": 1817.929910030216,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 16,
+      "key": "finetuned/i2sb-nfe16",
+      "masked_psnr_db": 20.571341610892993,
+      "masked_mae": 0.04833057144423947,
+      "lpips": 0.017725752230404623,
+      "ssim": 0.97842530036966,
+      "p50_ms": 3617.8815462626517,
+      "p95_ms": 3627.3554963991046,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 32,
+      "key": "finetuned/i2sb-nfe32",
+      "masked_psnr_db": 20.329093277405352,
+      "masked_mae": 0.04982489358371822,
+      "lpips": 0.0181692846995342,
+      "ssim": 0.9777411092072725,
+      "p50_ms": 7224.62765686214,
+      "p95_ms": 7242.61988629587,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 1,
+      "key": "finetuned/lbm-nfe1",
+      "masked_psnr_db": 18.105089828631765,
+      "masked_mae": 0.0730723797120542,
+      "lpips": 0.022006148266427772,
+      "ssim": 0.9731166294465462,
+      "p50_ms": 147.29075273498893,
+      "p95_ms": 163.51058273576197,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 2,
+      "key": "finetuned/lbm-nfe2",
+      "masked_psnr_db": 16.95850020274712,
+      "masked_mae": 0.08612527702644002,
+      "lpips": 0.026561754916277398,
+      "ssim": 0.9698060198376576,
+      "p50_ms": 218.4713240712881,
+      "p95_ms": 236.70296394266185,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 4,
+      "key": "finetuned/lbm-nfe4",
+      "masked_psnr_db": 16.256468098424026,
+      "masked_mae": 0.09436810609380093,
+      "lpips": 0.0299320022872962,
+      "ssim": 0.9678321704268456,
+      "p50_ms": 339.96239118278027,
+      "p95_ms": 359.2801648192107,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 8,
+      "key": "finetuned/lbm-nfe8",
+      "masked_psnr_db": 16.15500904639625,
+      "masked_mae": 0.09769473219542608,
+      "lpips": 0.03199932116406975,
+      "ssim": 0.9667916682859262,
+      "p50_ms": 601.1517336592078,
+      "p95_ms": 628.102107392624,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 16,
+      "key": "finetuned/lbm-nfe16",
+      "masked_psnr_db": 16.01386144845807,
+      "masked_mae": 0.10040480072590678,
+      "lpips": 0.03349724596963218,
+      "ssim": 0.9660916359474262,
+      "p50_ms": 1130.2871056832373,
+      "p95_ms": 1159.812694042921,
+      "count": 108,
+      "paired": 96
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 32,
+      "key": "finetuned/lbm-nfe32",
+      "masked_psnr_db": 15.922658587949341,
+      "masked_mae": 0.10222313965884193,
+      "lpips": 0.03444592251556363,
+      "ssim": 0.9655761998146772,
+      "p50_ms": 2130.3117745555937,
+      "p95_ms": 2191.3296771235764,
+      "count": 108,
+      "paired": 96
+    }
+  ],
+  "validation_rows": [
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 1,
+      "key": "pretrained/i2sb-nfe1-validation",
+      "masked_psnr_db": 19.92770985173643,
+      "masked_mae": 0.06728391749493312,
+      "lpips": 0.03996523022487963,
+      "ssim": 0.9695352893322706,
+      "p50_ms": 235.67129764705896,
+      "p95_ms": 237.6561730634421,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 2,
+      "key": "pretrained/i2sb-nfe2-validation",
+      "masked_psnr_db": 19.864971071464424,
+      "masked_mae": 0.06555261736502871,
+      "lpips": 0.03660105235849187,
+      "ssim": 0.9695085249841213,
+      "p50_ms": 461.5413062274456,
+      "p95_ms": 463.6455239262432,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 4,
+      "key": "pretrained/i2sb-nfe4-validation",
+      "masked_psnr_db": 19.302378302847885,
+      "masked_mae": 0.06827261384023586,
+      "lpips": 0.03386617525575275,
+      "ssim": 0.967724627815187,
+      "p50_ms": 912.4225559644401,
+      "p95_ms": 915.2808687649667,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 8,
+      "key": "pretrained/i2sb-nfe8-validation",
+      "masked_psnr_db": 18.624812661037737,
+      "masked_mae": 0.07276595933944918,
+      "lpips": 0.03341203652007607,
+      "ssim": 0.9657605644315481,
+      "p50_ms": 1815.8015315420926,
+      "p95_ms": 1819.7105911560357,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 16,
+      "key": "pretrained/i2sb-nfe16-validation",
+      "masked_psnr_db": 18.149508423308934,
+      "masked_mae": 0.07636654490488581,
+      "lpips": 0.03410732833071961,
+      "ssim": 0.9643171261996031,
+      "p50_ms": 3619.1175994463265,
+      "p95_ms": 3623.123373556882,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "i2sb",
+      "nfe": 32,
+      "key": "pretrained/i2sb-nfe32-validation",
+      "masked_psnr_db": 17.876110882288934,
+      "masked_mae": 0.07861213361320551,
+      "lpips": 0.034814104716360816,
+      "ssim": 0.9634460993111134,
+      "p50_ms": 7236.0074277967215,
+      "p95_ms": 7240.245490847155,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 1,
+      "key": "pretrained/lbm-nfe1-validation",
+      "masked_psnr_db": 10.774581819432928,
+      "masked_mae": 0.2058169586234726,
+      "lpips": 0.08405610672707553,
+      "ssim": 0.9471774669364095,
+      "p50_ms": 150.1984829083085,
+      "p95_ms": 153.96174397319555,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 2,
+      "key": "pretrained/lbm-nfe2-validation",
+      "masked_psnr_db": 10.623199038234999,
+      "masked_mae": 0.20960910007124767,
+      "lpips": 0.0850661414951901,
+      "ssim": 0.9469975177198648,
+      "p50_ms": 220.1697127893567,
+      "p95_ms": 226.1210097000003,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 4,
+      "key": "pretrained/lbm-nfe4-validation",
+      "masked_psnr_db": 10.534519875765259,
+      "masked_mae": 0.21180063355132006,
+      "lpips": 0.08567064152884996,
+      "ssim": 0.9468500716611743,
+      "p50_ms": 342.16385753825307,
+      "p95_ms": 349.83735168352723,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 8,
+      "key": "pretrained/lbm-nfe8-validation",
+      "masked_psnr_db": 10.634357767874395,
+      "masked_mae": 0.20866088900947943,
+      "lpips": 0.08467985919560306,
+      "ssim": 0.9471511021256447,
+      "p50_ms": 608.3195507526398,
+      "p95_ms": 618.8950326293707,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 16,
+      "key": "pretrained/lbm-nfe16-validation",
+      "masked_psnr_db": 10.690689188033083,
+      "masked_mae": 0.2069026114186272,
+      "lpips": 0.08411191788763972,
+      "ssim": 0.9472749996930361,
+      "p50_ms": 1112.7641419880092,
+      "p95_ms": 1135.6124283280224,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "pretrained",
+      "method": "lbm",
+      "nfe": 32,
+      "key": "pretrained/lbm-nfe32-validation",
+      "masked_psnr_db": 10.73387647159706,
+      "masked_mae": 0.20564076051232405,
+      "lpips": 0.08360925453234813,
+      "ssim": 0.9473471194505692,
+      "p50_ms": 2175.9787863120437,
+      "p95_ms": 2214.979078620672,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 1,
+      "key": "finetuned/i2sb-nfe1-validation",
+      "masked_psnr_db": 21.361525710684717,
+      "masked_mae": 0.051025576307438314,
+      "lpips": 0.029782007667563448,
+      "ssim": 0.9744768710806966,
+      "p50_ms": 235.57445826008916,
+      "p95_ms": 237.53035585395992,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 2,
+      "key": "finetuned/i2sb-nfe2-validation",
+      "masked_psnr_db": 21.16989442439422,
+      "masked_mae": 0.05085937591502443,
+      "lpips": 0.026281854591843512,
+      "ssim": 0.9743104437366128,
+      "p50_ms": 461.2660971470177,
+      "p95_ms": 465.2257177513093,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 4,
+      "key": "finetuned/i2sb-nfe4-validation",
+      "masked_psnr_db": 20.453493810163504,
+      "masked_mae": 0.05494300276041031,
+      "lpips": 0.024608494819631233,
+      "ssim": 0.9722676975652575,
+      "p50_ms": 912.801690865308,
+      "p95_ms": 915.1711623650044,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 8,
+      "key": "finetuned/i2sb-nfe8-validation",
+      "masked_psnr_db": 19.737808980693472,
+      "masked_mae": 0.05952042374701705,
+      "lpips": 0.024359342805382767,
+      "ssim": 0.9702683538198471,
+      "p50_ms": 1814.6261852234602,
+      "p95_ms": 1819.739378290251,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 16,
+      "key": "finetuned/i2sb-nfe16-validation",
+      "masked_psnr_db": 19.248955408204758,
+      "masked_mae": 0.0629901595384581,
+      "lpips": 0.024989337913893905,
+      "ssim": 0.968820171430707,
+      "p50_ms": 3619.953476358205,
+      "p95_ms": 3624.134161043912,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 32,
+      "key": "finetuned/i2sb-nfe32-validation",
+      "masked_psnr_db": 18.970250428715538,
+      "masked_mae": 0.06510226771933958,
+      "lpips": 0.025623044228723302,
+      "ssim": 0.9679480502381921,
+      "p50_ms": 7234.143511392176,
+      "p95_ms": 7239.578786958009,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 1,
+      "key": "finetuned/lbm-nfe1-validation",
+      "masked_psnr_db": 18.72418378661957,
+      "masked_mae": 0.07388919568620622,
+      "lpips": 0.025341249767734553,
+      "ssim": 0.9689372172579169,
+      "p50_ms": 148.99564255028963,
+      "p95_ms": 153.3582414034754,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 2,
+      "key": "finetuned/lbm-nfe2-validation",
+      "masked_psnr_db": 17.89033206832768,
+      "masked_mae": 0.08333983970806003,
+      "lpips": 0.029818262744811364,
+      "ssim": 0.9663848849013448,
+      "p50_ms": 217.47174626216292,
+      "p95_ms": 223.17536915652454,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 4,
+      "key": "finetuned/lbm-nfe4-validation",
+      "masked_psnr_db": 17.326477583515874,
+      "masked_mae": 0.08984439162304625,
+      "lpips": 0.03350717312605411,
+      "ssim": 0.9645272260531783,
+      "p50_ms": 345.82091541960835,
+      "p95_ms": 352.2840762976557,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 8,
+      "key": "finetuned/lbm-nfe8-validation",
+      "masked_psnr_db": 17.232574086620627,
+      "masked_mae": 0.09250930009875447,
+      "lpips": 0.03533975363097852,
+      "ssim": 0.9638556493446231,
+      "p50_ms": 613.2000247016549,
+      "p95_ms": 635.7796990312636,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 16,
+      "key": "finetuned/lbm-nfe16-validation",
+      "masked_psnr_db": 17.112409479852275,
+      "masked_mae": 0.0948561989935115,
+      "lpips": 0.03729750867933035,
+      "ssim": 0.963185609318316,
+      "p50_ms": 1102.8133532963693,
+      "p95_ms": 1134.9165190942585,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 32,
+      "key": "finetuned/lbm-nfe32-validation",
+      "masked_psnr_db": 16.978385447930798,
+      "masked_mae": 0.09687988596851937,
+      "lpips": 0.038819972392957425,
+      "ssim": 0.9626122424378991,
+      "p50_ms": 2141.8006233870983,
+      "p95_ms": 2193.3311734348536,
+      "count": 64,
+      "paired": 64
+    }
+  ],
+  "paired_changes": {
+    "finetuned/i2sb-nfe1": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 1.4643581086789221,
+      "bootstrap_95ci_db": [
+        0.9005643512831266,
+        2.137964039702983
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe1-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 1.433815858948284,
+      "bootstrap_95ci_db": [
+        0.8165627390776686,
+        2.2671161379387472
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe16": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 1.13759377217623,
+      "bootstrap_95ci_db": [
+        0.7279222316132844,
+        1.6324268887718132
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe16-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 1.0994469848958244,
+      "bootstrap_95ci_db": [
+        0.5847777743171445,
+        1.7349537705921314
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe2": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 1.3098592142856216,
+      "bootstrap_95ci_db": [
+        0.7849403782093822,
+        1.9454085380075088
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe2-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 1.3049233529297943,
+      "bootstrap_95ci_db": [
+        0.72360267085416,
+        2.05872681150756
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe32": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 1.131487695858112,
+      "bootstrap_95ci_db": [
+        0.7358576784999112,
+        1.6066256239494638
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe32-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 1.0941395464266026,
+      "bootstrap_95ci_db": [
+        0.5869817853407461,
+        1.7200515395763871
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe4": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 1.210237698741959,
+      "bootstrap_95ci_db": [
+        0.7380883040128794,
+        1.759937837957836
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe4-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 1.151115507315619,
+      "bootstrap_95ci_db": [
+        0.6176253304490937,
+        1.8307443249662483
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe8": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 1.1510660770876397,
+      "bootstrap_95ci_db": [
+        0.7243902945347123,
+        1.6583659447473704
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/i2sb-nfe8-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 1.1129963196557378,
+      "bootstrap_95ci_db": [
+        0.599736881739703,
+        1.7691635788752353
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe1": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 8.329265502278401,
+      "bootstrap_95ci_db": [
+        7.465332707679442,
+        9.248914732151023
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe1-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 7.949601967186643,
+      "bootstrap_95ci_db": [
+        6.572288762382489,
+        9.417704717688471
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe16": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 6.283102314915084,
+      "bootstrap_95ci_db": [
+        5.552249097101459,
+        7.023625375053091
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe16-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 6.421720291819193,
+      "bootstrap_95ci_db": [
+        5.3303130685274125,
+        7.564103501122797
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe2": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 7.306614026833428,
+      "bootstrap_95ci_db": [
+        6.4996666919430455,
+        8.151681784793908
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe2-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 7.2671330300926815,
+      "bootstrap_95ci_db": [
+        5.996357977834524,
+        8.598362637377301
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe32": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 6.134290912185705,
+      "bootstrap_95ci_db": [
+        5.40632163246499,
+        6.85135646089837
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe32-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 6.2445089763337345,
+      "bootstrap_95ci_db": [
+        5.181314951164155,
+        7.370418470776008
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe4": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 6.699487611635121,
+      "bootstrap_95ci_db": [
+        5.927384133402483,
+        7.515776284943745
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe4-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 6.7919577077506155,
+      "bootstrap_95ci_db": [
+        5.6360533993958475,
+        7.999145726021045
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe8": {
+      "paired_images": 96,
+      "delta_masked_psnr_db": 6.489496434551168,
+      "bootstrap_95ci_db": [
+        5.745092070089967,
+        7.266259285065029
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 96,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    },
+    "finetuned/lbm-nfe8-validation": {
+      "paired_images": 64,
+      "delta_masked_psnr_db": 6.598216318746232,
+      "bootstrap_95ci_db": [
+        5.466216588274718,
+        7.781452471095619
+      ],
+      "bootstrap_repetitions": 2000,
+      "bootstrap_unit": "clean-image cluster",
+      "clean_image_clusters": 64,
+      "warning": "Single inference/training seed; this CI does not include training-seed variability"
+    }
+  },
+  "metrics_by_dataset": {
+    "pretrained/brushnet": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0054782902330566445,
+        "masked_mse": 0.1371753411752555,
+        "masked_mae": 0.25747592975191463,
+        "ssim": 0.9454423021525145,
+        "lpips_alex": 0.08014311849319711,
+        "outside_input_mae": 0.0,
+        "psnr_db": 22.613549630868018,
+        "masked_psnr_db": 8.627239509762674,
+        "latency_ms": {
+          "p50": 2059.49774896726,
+          "p95": 2075.2779450733215,
+          "mean": 2031.6827270995689
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.009115482203318,
+          "masked_mse": 0.14232118598495921,
+          "masked_mae": 0.27375039272010326,
+          "ssim": 0.9350773245096207,
+          "lpips_alex": 0.08950906906587382,
+          "outside_input_mae": 0.0,
+          "psnr_db": 20.402203524943566,
+          "masked_psnr_db": 8.467304458644255,
+          "latency_ms": {
+            "p50": 2060.245726723224,
+            "p95": 2065.5005124863237,
+            "mean": 2062.8012515371665
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.004926678361374097,
+          "masked_mse": 0.06263400864433304,
+          "masked_mae": 0.16893268450318524,
+          "ssim": 0.9342783465981483,
+          "lpips_alex": 0.08011326709978069,
+          "outside_input_mae": 0.0,
+          "psnr_db": 23.07445789752694,
+          "masked_psnr_db": 12.031897920923726,
+          "latency_ms": {
+            "p50": 1893.5008025728166,
+            "p95": 2077.050942229107,
+            "mean": 1923.3701719592016
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.006067408321844899,
+          "masked_mse": 0.09992664348101243,
+          "masked_mae": 0.2309407057861487,
+          "ssim": 0.925268272558848,
+          "lpips_alex": 0.11778826078322406,
+          "outside_input_mae": 0.0,
+          "psnr_db": 22.169967771085407,
+          "masked_psnr_db": 10.003187002220706,
+          "latency_ms": {
+            "p50": 2065.168283879757,
+            "p95": 2083.9183846488595,
+            "mean": 2067.5274551613256
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0018035920456895838,
+          "masked_mse": 0.24381952659071734,
+          "masked_mae": 0.3562799359982212,
+          "ssim": 0.9871452649434408,
+          "lpips_alex": 0.03316187702390986,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.438616887129605,
+          "masked_psnr_db": 6.129315163098742,
+          "latency_ms": {
+            "p50": 2058.788147754967,
+            "p95": 2063.446385320276,
+            "mean": 2059.0667704042667
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 2058.231607079506,
+            "p95": 2067.805267404765,
+            "mean": 2059.613245772198
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe1": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.00043966922015877447,
+        "masked_mse": 0.008493500451246897,
+        "masked_mae": 0.05833458807319403,
+        "ssim": 0.9776746183633804,
+        "lpips_alex": 0.026638233834603398,
+        "outside_input_mae": 0.0,
+        "psnr_db": 33.5687393688904,
+        "masked_psnr_db": 20.70913285804349,
+        "latency_ms": {
+          "p50": 230.85731733590364,
+          "p95": 237.60449746623635,
+          "mean": 221.91533527371507
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00043201270621769555,
+          "masked_mse": 0.006627819449931849,
+          "masked_mae": 0.04546135136236747,
+          "ssim": 0.982049785554409,
+          "lpips_alex": 0.017206105195024673,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.64503479668699,
+          "masked_psnr_db": 21.786293308149087,
+          "latency_ms": {
+            "p50": 230.7589161209762,
+            "p95": 234.14767892099917,
+            "mean": 231.25686248143515
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005749424048803556,
+          "masked_mse": 0.00872229759018713,
+          "masked_mae": 0.05654290427143375,
+          "ssim": 0.9737168252468109,
+          "lpips_alex": 0.025525520004748614,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.40375658780736,
+          "masked_psnr_db": 20.593691000093752,
+          "latency_ms": {
+            "p50": 177.0585081540048,
+            "p95": 237.53333291970188,
+            "mean": 183.63826492956528
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.000703779334723246,
+          "masked_mse": 0.012512881075963378,
+          "masked_mae": 0.08394681522622705,
+          "ssim": 0.9583842506011327,
+          "lpips_alex": 0.05871032865252346,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.525634896284558,
+          "masked_psnr_db": 19.026426830056966,
+          "latency_ms": {
+            "p50": 237.32317937538028,
+            "p95": 237.72027045488358,
+            "mean": 237.35805119698247
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 4.7942434813800595e-05,
+          "masked_mse": 0.006111003688905233,
+          "masked_mae": 0.04738728143274784,
+          "ssim": 0.996547612051169,
+          "lpips_alex": 0.005110981486116846,
+          "outside_input_mae": 0.0,
+          "psnr_db": 43.19279913578413,
+          "masked_psnr_db": 22.138874541183824,
+          "latency_ms": {
+            "p50": 230.78014282509685,
+            "p95": 231.44866791553795,
+            "mean": 230.8618703391403
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 230.97435338422656,
+            "p95": 231.24668835662305,
+            "mean": 231.00791956918934
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe1-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0005748639556131252,
+        "masked_mse": 0.010167847286766118,
+        "masked_mae": 0.06728391749493312,
+        "ssim": 0.9695352893322706,
+        "lpips_alex": 0.03996523022487963,
+        "outside_input_mae": 0.0,
+        "psnr_db": 32.40434921079313,
+        "masked_psnr_db": 19.92770985173643,
+        "latency_ms": {
+          "p50": 235.67129764705896,
+          "p95": 237.6561730634421,
+          "mean": 233.8372158119455
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0007634034425905156,
+          "masked_mse": 0.01275176595299854,
+          "masked_mae": 0.0819716589176096,
+          "ssim": 0.9597476348280907,
+          "lpips_alex": 0.05413532420061529,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.172458859186293,
+          "masked_psnr_db": 18.944296669528278,
+          "latency_ms": {
+            "p50": 237.19162540510297,
+            "p95": 238.56012164615095,
+            "mean": 237.35913110431284
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0003863244686357348,
+          "masked_mse": 0.0075839286205336975,
+          "masked_mae": 0.05259617607225664,
+          "ssim": 0.9793229438364506,
+          "lpips_alex": 0.02579513624914398,
+          "outside_input_mae": 0.0,
+          "psnr_db": 34.13047784071219,
+          "masked_psnr_db": 21.20105763203511,
+          "latency_ms": {
+            "p50": 230.0386969000101,
+            "p95": 232.144865533337,
+            "mean": 230.31530051957816
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe16": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0006367287380987241,
+        "masked_mse": 0.011392662086611457,
+        "masked_mae": 0.05872094167716568,
+        "ssim": 0.9749094303697348,
+        "lpips_alex": 0.024185398443023587,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.960455482576627,
+        "masked_psnr_db": 19.433747838716762,
+        "latency_ms": {
+          "p50": 3614.8863853886724,
+          "p95": 3622.9620167519897,
+          "mean": 3415.221989672217
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006947682857306366,
+          "masked_mse": 0.010360873191530118,
+          "masked_mae": 0.049708618433214724,
+          "ssim": 0.9801630477110544,
+          "lpips_alex": 0.013130684058220746,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.581600141261113,
+          "masked_psnr_db": 19.846036416677435,
+          "latency_ms": {
+            "p50": 3615.091255865991,
+            "p95": 3618.42856570147,
+            "mean": 3615.5153535461673
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0008795101953834225,
+          "masked_mse": 0.012319714158365969,
+          "masked_mae": 0.060353485440524914,
+          "ssim": 0.9693889369567236,
+          "lpips_alex": 0.020347391936714605,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.55759121785716,
+          "masked_psnr_db": 19.093993685420873,
+          "latency_ms": {
+            "p50": 2595.1296258717775,
+            "p95": 3556.9550920277825,
+            "mean": 2709.216017702905
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0009143260794341282,
+          "masked_mse": 0.015794609765483376,
+          "masked_mae": 0.0888381446711719,
+          "ssim": 0.9520065014561018,
+          "lpips_alex": 0.06230496735467265,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.388988926210324,
+          "masked_psnr_db": 18.014910996601184,
+          "latency_ms": {
+            "p50": 3621.988395228982,
+            "p95": 3623.660275293514,
+            "mean": 3621.990051624986
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 5.831039184670909e-05,
+          "masked_mse": 0.007095451231066363,
+          "masked_mae": 0.03598351816375119,
+          "ssim": 0.9980792353550593,
+          "lpips_alex": 0.0009585504224863447,
+          "outside_input_mae": 0.0,
+          "psnr_db": 42.34254040103708,
+          "masked_psnr_db": 21.490199806249926,
+          "latency_ms": {
+            "p50": 3613.879784476012,
+            "p95": 3616.267941100523,
+            "mean": 3613.98402605361
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 3615.571008529514,
+            "p95": 3617.1880315989256,
+            "mean": 3615.5870091946176
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe16-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0008890670716468208,
+        "masked_mse": 0.015312607748455775,
+        "masked_mae": 0.07636654490488581,
+        "ssim": 0.9643171261996031,
+        "lpips_alex": 0.03410732833071961,
+        "outside_input_mae": 0.0,
+        "psnr_db": 30.510654744096154,
+        "masked_psnr_db": 18.149508423308934,
+        "latency_ms": {
+          "p50": 3619.1175994463265,
+          "p95": 3623.123373556882,
+          "mean": 3618.5798731457908
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0011273546845131932,
+          "masked_mse": 0.018747340865957085,
+          "masked_mae": 0.09215916151879355,
+          "ssim": 0.9529444109648466,
+          "lpips_alex": 0.052781989477807656,
+          "outside_input_mae": 0.0,
+          "psnr_db": 29.47939426196154,
+          "masked_psnr_db": 17.270603241570473,
+          "latency_ms": {
+            "p50": 3622.1932196058333,
+            "p95": 3623.5750388354063,
+            "mean": 3622.0762408920564
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0006507794587804483,
+          "masked_mse": 0.011877874630954466,
+          "masked_mae": 0.060573928290978074,
+          "ssim": 0.9756898414343596,
+          "lpips_alex": 0.015432667183631565,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.865661636010234,
+          "masked_psnr_db": 19.252612629428175,
+          "latency_ms": {
+            "p50": 3615.113095380366,
+            "p95": 3616.948838578537,
+            "mean": 3615.083505399525
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe2": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.00044984287375330706,
+        "masked_mse": 0.008276077595307166,
+        "masked_mae": 0.05283390548235426,
+        "ssim": 0.978361909588178,
+        "lpips_alex": 0.024360559450485653,
+        "outside_input_mae": 0.0,
+        "psnr_db": 33.46939155065039,
+        "masked_psnr_db": 20.821754461049323,
+        "latency_ms": {
+          "p50": 456.0854285955429,
+          "p95": 462.9669886548072,
+          "mean": 434.4659204577544
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0004466827381293115,
+          "masked_mse": 0.006752761020228111,
+          "masked_mae": 0.04207718981585155,
+          "ssim": 0.9833100363612175,
+          "lpips_alex": 0.014622980306739919,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.50000830335503,
+          "masked_psnr_db": 21.705186196612352,
+          "latency_ms": {
+            "p50": 456.12337021157146,
+            "p95": 459.2400230932981,
+            "mean": 456.6368719485278
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005950369278456454,
+          "masked_mse": 0.008744319377001375,
+          "masked_mae": 0.052300428544792034,
+          "ssim": 0.9743825073043505,
+          "lpips_alex": 0.02265584746184383,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.25456081226176,
+          "masked_psnr_db": 20.582739886228193,
+          "latency_ms": {
+            "p50": 338.12767965719104,
+            "p95": 458.3169404417275,
+            "mean": 351.60930803976953
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0007148873678488599,
+          "masked_mse": 0.012373167090117931,
+          "masked_mae": 0.08237058700372775,
+          "ssim": 0.9575916106502215,
+          "lpips_alex": 0.05884139096209159,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.45762376905072,
+          "masked_psnr_db": 19.075191222210158,
+          "latency_ms": {
+            "p50": 462.68963580951095,
+            "p95": 463.3017184678465,
+            "mean": 462.79066017208
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 4.276446118941143e-05,
+          "masked_mse": 0.005234062893881249,
+          "masked_mae": 0.034587416565045714,
+          "ssim": 0.9981634840369225,
+          "lpips_alex": 0.0013220190712672775,
+          "outside_input_mae": 0.0,
+          "psnr_db": 43.68916995491273,
+          "masked_psnr_db": 22.811610630676583,
+          "latency_ms": {
+            "p50": 455.98794519901276,
+            "p95": 456.60487045533955,
+            "mean": 456.011876075839
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 456.03660866618156,
+            "p95": 456.58752457238734,
+            "mean": 456.09585164735716
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe2-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0005908555848961328,
+        "masked_mse": 0.01031579950813466,
+        "masked_mae": 0.06555261736502871,
+        "ssim": 0.9695085249841213,
+        "lpips_alex": 0.03660105235849187,
+        "outside_input_mae": 0.0,
+        "psnr_db": 32.285186550694085,
+        "masked_psnr_db": 19.864971071464424,
+        "latency_ms": {
+          "p50": 461.5413062274456,
+          "p95": 463.6455239262432,
+          "mean": 459.68606033420656
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0007725271510423681,
+          "masked_mse": 0.012854452150349971,
+          "masked_mae": 0.08097717998316512,
+          "ssim": 0.95929054915905,
+          "lpips_alex": 0.05176670821674634,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.12086248031717,
+          "masked_psnr_db": 18.909464280176223,
+          "latency_ms": {
+            "p50": 463.0562160164118,
+            "p95": 464.72176909446716,
+            "mean": 463.2411056663841
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0004091840187498974,
+          "masked_mse": 0.007777146865919349,
+          "masked_mae": 0.0501280547468923,
+          "ssim": 0.9797265008091927,
+          "lpips_alex": 0.021435396500237403,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.880813366027624,
+          "masked_psnr_db": 21.091796996232347,
+          "latency_ms": {
+            "p50": 455.933743622154,
+            "p95": 456.821304699406,
+            "mean": 456.131015002029
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe32": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0006747855666237035,
+        "masked_mse": 0.01202927468108328,
+        "masked_mae": 0.060321104260462256,
+        "ssim": 0.9742297232151031,
+        "lpips_alex": 0.02466330221163086,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.708342153578364,
+        "masked_psnr_db": 19.19760558154724,
+        "latency_ms": {
+          "p50": 7225.526655558497,
+          "p95": 7235.48012287356,
+          "mean": 6821.56035238532
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.000739272463817997,
+          "masked_mse": 0.01102655000431696,
+          "masked_mae": 0.05136066042662909,
+          "ssim": 0.9794932852188746,
+          "lpips_alex": 0.013369732201681472,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.311954699618397,
+          "masked_psnr_db": 19.57560348707601,
+          "latency_ms": {
+            "p50": 7226.448929402977,
+            "p95": 7228.724873904139,
+            "mean": 7226.210537638205
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0009397483794100955,
+          "masked_mse": 0.013067383429491505,
+          "masked_mae": 0.06231609367144605,
+          "ssim": 0.9682924275596937,
+          "lpips_alex": 0.02089329505489938,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.26988414551484,
+          "masked_psnr_db": 18.838113654337246,
+          "latency_ms": {
+            "p50": 5172.423157840967,
+            "p95": 7098.276538494973,
+            "mean": 5400.434365767675
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0009591147247647314,
+          "masked_mse": 0.016582592948301073,
+          "masked_mae": 0.0905647692270577,
+          "ssim": 0.9511423657337824,
+          "lpips_alex": 0.06339940643132043,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.181294414713946,
+          "masked_psnr_db": 17.803475597270907,
+          "latency_ms": {
+            "p50": 7233.603016473353,
+            "p95": 7236.154754878953,
+            "mean": 7233.348477825833
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 6.1006698501990066e-05,
+          "masked_mse": 0.00744057234222358,
+          "masked_mae": 0.03704289371671621,
+          "ssim": 0.9979908143480619,
+          "lpips_alex": 0.0009907751586221518,
+          "outside_input_mae": 0.0,
+          "psnr_db": 42.146224770755374,
+          "masked_psnr_db": 21.283936564555756,
+          "latency_ms": {
+            "p50": 7223.4668815508485,
+            "p95": 7227.472288301215,
+            "mean": 7223.644790356047
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 7226.23761696741,
+            "p95": 7230.325199244544,
+            "mean": 7226.76682829236
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe32-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0009504866087368669,
+        "masked_mse": 0.016307557247046134,
+        "masked_mae": 0.07861213361320551,
+        "ssim": 0.9634460993111134,
+        "lpips_alex": 0.034814104716360816,
+        "outside_input_mae": 0.0,
+        "psnr_db": 30.2205399746519,
+        "masked_psnr_db": 17.876110882288934,
+        "latency_ms": {
+          "p50": 7236.0074277967215,
+          "p95": 7240.245490847155,
+          "mean": 7235.234818857862
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0012047340489118596,
+          "masked_mse": 0.019968161304859677,
+          "masked_mae": 0.0945992799825035,
+          "ssim": 0.9519884381443262,
+          "lpips_alex": 0.0540327503986191,
+          "outside_input_mae": 0.0,
+          "psnr_db": 29.191088151951877,
+          "masked_psnr_db": 16.99661923708031,
+          "latency_ms": {
+            "p50": 7238.385012373328,
+            "p95": 7242.194321146235,
+            "mean": 7238.737140462035
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0006962391685618741,
+          "masked_mse": 0.01264695318923259,
+          "masked_mae": 0.06262498724390753,
+          "ssim": 0.9749037604779005,
+          "lpips_alex": 0.015595459034102532,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.57241548113223,
+          "masked_psnr_db": 18.98014088913481,
+          "latency_ms": {
+            "p50": 7231.908842455596,
+            "p95": 7234.672405803576,
+            "mean": 7231.732497253688
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe4": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.000505627409520463,
+        "masked_mse": 0.009192812729291214,
+        "masked_mae": 0.053536489824182354,
+        "ssim": 0.9773651827126741,
+        "lpips_alex": 0.02355297340731492,
+        "outside_input_mae": 0.0,
+        "psnr_db": 32.961693914487,
+        "masked_psnr_db": 20.365515869912933,
+        "latency_ms": {
+          "p50": 907.58490934968,
+          "p95": 914.7187868598849,
+          "mean": 860.4471541044337
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.000529447004718501,
+          "masked_mse": 0.007937408836975616,
+          "masked_mae": 0.04395551032697161,
+          "ssim": 0.9824750324090322,
+          "lpips_alex": 0.013385642552748322,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.76177504319784,
+          "masked_psnr_db": 21.00321249646526,
+          "latency_ms": {
+            "p50": 907.5540010817349,
+            "p95": 909.9899959750473,
+            "mean": 907.8667659390097
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006780682910540273,
+          "masked_mse": 0.009818197063699094,
+          "masked_mae": 0.05407246462224672,
+          "ssim": 0.9729970470070839,
+          "lpips_alex": 0.020754866578499787,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.687265643418364,
+          "masked_psnr_db": 20.079682553062035,
+          "latency_ms": {
+            "p50": 660.7918343506753,
+            "p95": 901.119719725102,
+            "mean": 688.4773918815578
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0007673012460903313,
+          "masked_mse": 0.013234186194798289,
+          "masked_mae": 0.08327024267055094,
+          "ssim": 0.9556286558508873,
+          "lpips_alex": 0.05914852965118674,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.15034096508357,
+          "masked_psnr_db": 18.783027594608523,
+          "latency_ms": {
+            "p50": 914.2285655252635,
+            "p95": 914.8643858265132,
+            "mean": 914.208080386743
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 4.769309621899254e-05,
+          "masked_mse": 0.005781458821691861,
+          "masked_mae": 0.03284774167696014,
+          "ssim": 0.9983599955836931,
+          "lpips_alex": 0.000922854846824824,
+          "outside_input_mae": 0.0,
+          "psnr_db": 43.215444824062565,
+          "masked_psnr_db": 22.37962563262513,
+          "latency_ms": {
+            "p50": 907.4882785789669,
+            "p95": 908.2664410583675,
+            "mean": 907.4547650913397
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 907.8771970234811,
+            "p95": 909.185608336702,
+            "mean": 908.0103803426027
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe4-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0006728503092432447,
+        "masked_mse": 0.011742543284299245,
+        "masked_mae": 0.06827261384023586,
+        "ssim": 0.967724627815187,
+        "lpips_alex": 0.03386617525575275,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.720815436520585,
+        "masked_psnr_db": 19.302378302847885,
+        "latency_ms": {
+          "p50": 912.4225559644401,
+          "p95": 915.2808687649667,
+          "mean": 911.1021217831876
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0008583607542220761,
+          "masked_mse": 0.014397948814803385,
+          "masked_mae": 0.08337525324895978,
+          "ssim": 0.9569592624902725,
+          "lpips_alex": 0.05001348667428829,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.663301473030913,
+          "masked_psnr_db": 18.416993747008537,
+          "latency_ms": {
+            "p50": 914.4156575202942,
+            "p95": 915.4350311495364,
+            "mean": 914.5337093796115
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.00048733986426441334,
+          "masked_mse": 0.009087137753795105,
+          "masked_mae": 0.053169974431511946,
+          "ssim": 0.9784899931401014,
+          "lpips_alex": 0.017718863837217214,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.1216806199866,
+          "masked_psnr_db": 20.415728883379714,
+          "latency_ms": {
+            "p50": 907.2226830758154,
+            "p95": 909.9628959782422,
+            "mean": 907.6705341867637
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe8": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0005774667525815976,
+        "masked_mse": 0.01040367378160075,
+        "masked_mae": 0.056282715617271606,
+        "ssim": 0.9759883830944697,
+        "lpips_alex": 0.023667773865933366,
+        "outside_input_mae": 0.0,
+        "psnr_db": 32.384730150479506,
+        "masked_psnr_db": 19.828132740340127,
+        "latency_ms": {
+          "p50": 1811.0671821050346,
+          "p95": 1818.742024479434,
+          "mean": 1712.921159040114
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006231184936495993,
+          "masked_mse": 0.009302593106743492,
+          "masked_mae": 0.0471364651263381,
+          "ssim": 0.9811867276827494,
+          "lpips_alex": 0.01299274644892042,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.05429359047304,
+          "masked_psnr_db": 20.313959745671035,
+          "latency_ms": {
+            "p50": 1811.1416553147137,
+            "p95": 1813.7092698831111,
+            "mean": 1811.3871678942814
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0007869137629672451,
+          "masked_mse": 0.011179230762839628,
+          "masked_mae": 0.05743759408748398,
+          "ssim": 0.9710398068030676,
+          "lpips_alex": 0.02003612639888767,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.040728588983217,
+          "masked_psnr_db": 19.51588079003043,
+          "latency_ms": {
+            "p50": 1306.629093363881,
+            "p95": 1786.594681255519,
+            "mean": 1362.6138800367091
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0008459750048738593,
+          "masked_mse": 0.014600347523810342,
+          "masked_mae": 0.08615515644972523,
+          "ssim": 0.9535138706366221,
+          "lpips_alex": 0.06071789976946699,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.72642468409818,
+          "masked_psnr_db": 18.356368068267326,
+          "latency_ms": {
+            "p50": 1817.9304655641317,
+            "p95": 1818.8561370130628,
+            "mean": 1817.9241846470784
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 5.3859748835686595e-05,
+          "masked_mse": 0.006532523733009536,
+          "masked_mae": 0.03440164680553911,
+          "ssim": 0.9982131272554398,
+          "lpips_alex": 0.0009243228464583808,
+          "outside_input_mae": 0.0,
+          "psnr_db": 42.68735676166426,
+          "masked_psnr_db": 21.84919003782595,
+          "latency_ms": {
+            "p50": 1810.3478173725307,
+            "p95": 1811.4194891415536,
+            "mean": 1810.3648743126541
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 1811.6956874728203,
+            "p95": 1812.9273430909961,
+            "mean": 1811.7102175795783
+          }
+        }
+      }
+    },
+    "pretrained/i2sb-nfe8-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0007914575775274102,
+        "masked_mse": 0.013725201652960095,
+        "masked_mae": 0.07276595933944918,
+        "ssim": 0.9657605644315481,
+        "lpips_alex": 0.03341203652007607,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.0157235855211,
+        "masked_psnr_db": 18.624812661037737,
+        "latency_ms": {
+          "p50": 1815.8015315420926,
+          "p95": 1819.7105911560357,
+          "mean": 1814.6383582643466
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0010044678152780762,
+          "masked_mse": 0.016799140475995955,
+          "masked_mae": 0.08821845304919407,
+          "ssim": 0.9545979369431734,
+          "lpips_alex": 0.050995423989661504,
+          "outside_input_mae": 0.0,
+          "psnr_db": 29.980639741681596,
+          "masked_psnr_db": 17.747129382789833,
+          "latency_ms": {
+            "p50": 1817.7378214895725,
+            "p95": 1820.9882681723684,
+            "mean": 1818.2864711852744
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0005784473397767442,
+          "masked_mse": 0.010651262829924235,
+          "masked_mae": 0.0573134656297043,
+          "ssim": 0.9769231919199228,
+          "lpips_alex": 0.01582864905049064,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.37736171864101,
+          "masked_psnr_db": 19.72598898558159,
+          "latency_ms": {
+            "p50": 1810.6778538785875,
+            "p95": 1813.824189407751,
+            "mean": 1810.9902453434188
+          }
+        }
+      }
+    },
+    "pretrained/input": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.006362071471841831,
+        "masked_mse": 0.11554871883940147,
+        "masked_mae": 0.23815285947542483,
+        "ssim": 0.9507657879342636,
+        "lpips_alex": 0.07580397096580782,
+        "outside_input_mae": 0.0,
+        "psnr_db": 21.964014563144513,
+        "masked_psnr_db": 9.372348654515351
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.011357376137311803,
+          "masked_mse": 0.20048003628229102,
+          "masked_mae": 0.3435242852816979,
+          "ssim": 0.9337603747844696,
+          "lpips_alex": 0.09613309346605092,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.44721990870398,
+          "masked_psnr_db": 6.979288677525721
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.011424184789840789,
+          "masked_mse": 0.1456169804247717,
+          "masked_mae": 0.2927827105546991,
+          "ssim": 0.9301242704192797,
+          "lpips_alex": 0.09773326870830108,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.421747806590158,
+          "masked_psnr_db": 8.36787978904913
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.002076489297602772,
+          "masked_mse": 0.03365970286540687,
+          "masked_mae": 0.1408579678585132,
+          "ssim": 0.9460329910119375,
+          "lpips_alex": 0.09203688802275185,
+          "outside_input_mae": 0.0,
+          "psnr_db": 26.8267030293794,
+          "masked_psnr_db": 14.72889722123824
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005902356626119598,
+          "masked_mse": 0.08243815578513629,
+          "masked_mae": 0.17544647420678908,
+          "ssim": 0.9931455155213674,
+          "lpips_alex": 0.017312633666127415,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.289745535489146,
+          "masked_psnr_db": 10.838717323379663
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null
+        }
+      }
+    },
+    "pretrained/lama": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0006396984914750862,
+        "masked_mse": 0.0113954818495093,
+        "masked_mae": 0.06277150793175679,
+        "ssim": 0.9733214788138866,
+        "lpips_alex": 0.02851964939206179,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.940246734262836,
+        "masked_psnr_db": 19.432673062748616,
+        "latency_ms": {
+          "p50": 26.636042166501284,
+          "p95": 71.55331256799396,
+          "mean": 88.78821919292763
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005386613912605753,
+          "masked_mse": 0.00797354593911829,
+          "masked_mae": 0.0460498781564335,
+          "ssim": 0.9808439339200655,
+          "lpips_alex": 0.011167379406591257,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.68684151544042,
+          "masked_psnr_db": 20.983484992668053,
+          "latency_ms": {
+            "p50": 26.50318993255496,
+            "p95": 26.981979003176093,
+            "mean": 113.31317810496937
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0009296213231676139,
+          "masked_mse": 0.012907826792798005,
+          "masked_mae": 0.06632651652519901,
+          "ssim": 0.9646998817722002,
+          "lpips_alex": 0.02702502842233419,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.316939232198546,
+          "masked_psnr_db": 18.891468709282464,
+          "latency_ms": {
+            "p50": 34.708065912127495,
+            "p95": 1469.2510953173007,
+            "mean": 213.57841587935886
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.001026837042900297,
+          "masked_mse": 0.016561931833469618,
+          "masked_mae": 0.09603044064715505,
+          "ssim": 0.9500627915064493,
+          "lpips_alex": 0.07437704650995632,
+          "outside_input_mae": 0.0,
+          "psnr_db": 29.88498472648615,
+          "masked_psnr_db": 17.808890071838036,
+          "latency_ms": {
+            "p50": 33.04425720125437,
+            "p95": 33.36539282463491,
+            "mean": 33.06876344140619
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 6.367420857185853e-05,
+          "masked_mse": 0.008138622832651285,
+          "masked_mae": 0.04267919639823958,
+          "ssim": 0.9976793080568314,
+          "lpips_alex": 0.0015091432293653877,
+          "outside_input_mae": 0.0,
+          "psnr_db": 41.96036444322898,
+          "masked_psnr_db": 20.894490775162552,
+          "latency_ms": {
+            "p50": 26.37847186997533,
+            "p95": 26.575891068205237,
+            "mean": 26.36516815982759
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 26.36863151565194,
+            "p95": 26.88902453519404,
+            "mean": 26.442921565224726
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe1": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.005834458311664885,
+        "masked_mse": 0.10529738051430589,
+        "masked_mae": 0.22541354904145314,
+        "ssim": 0.9510579463094473,
+        "lpips_alex": 0.07256770596685176,
+        "outside_input_mae": 0.0,
+        "psnr_db": 22.339994589288544,
+        "masked_psnr_db": 9.775824326353366,
+        "latency_ms": {
+          "p50": 146.62666525691748,
+          "p95": 160.075244680047,
+          "mean": 149.0935778107356
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.010605940732299738,
+          "masked_mse": 0.18535633237722018,
+          "masked_mae": 0.3283620771641533,
+          "ssim": 0.9344577267765999,
+          "lpips_alex": 0.0950255086645484,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.744508041179934,
+          "masked_psnr_db": 7.31992572464161,
+          "latency_ms": {
+            "p50": 146.88728004693985,
+            "p95": 152.34908359125257,
+            "mean": 147.4319016948963
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.010453703262896852,
+          "masked_mse": 0.12922206645210585,
+          "masked_mae": 0.2712741511253019,
+          "ssim": 0.9305751547217369,
+          "lpips_alex": 0.09446059483040396,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.807298318751073,
+          "masked_psnr_db": 8.886633182287483,
+          "latency_ms": {
+            "p50": 141.00042590871453,
+            "p95": 190.47199813649058,
+            "mean": 151.16233673567572
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0017129579752387751,
+          "masked_mse": 0.028517038755429287,
+          "masked_mae": 0.12999654343972603,
+          "ssim": 0.9464515050252279,
+          "lpips_alex": 0.0845672710177799,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.662532916438202,
+          "masked_psnr_db": 15.448955741549176,
+          "latency_ms": {
+            "p50": 152.65412675216794,
+            "p95": 154.1691470425576,
+            "mean": 152.61739837781838
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005652312762241726,
+          "masked_mse": 0.07809408447246824,
+          "masked_mae": 0.1720214244366313,
+          "ssim": 0.9927473987142245,
+          "lpips_alex": 0.016217449354674802,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.47773815125379,
+          "masked_psnr_db": 11.073818621312073,
+          "latency_ms": {
+            "p50": 146.5391074307263,
+            "p95": 148.87251113541424,
+            "mean": 146.81551853815714
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 146.07165521010756,
+            "p95": 146.47729969583452,
+            "mean": 145.7878896035254
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe1-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.004727184112724103,
+        "masked_mse": 0.08366461522291502,
+        "masked_mae": 0.2058169586234726,
+        "ssim": 0.9471774669364095,
+        "lpips_alex": 0.08405610672707553,
+        "outside_input_mae": 0.0,
+        "psnr_db": 23.25397482617121,
+        "masked_psnr_db": 10.774581819432928,
+        "latency_ms": {
+          "p50": 150.1984829083085,
+          "p95": 153.96174397319555,
+          "mean": 148.85218649578746
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0013591555997720661,
+          "masked_mse": 0.022145191540403175,
+          "masked_mae": 0.11541806499008089,
+          "ssim": 0.9541692156344652,
+          "lpips_alex": 0.07348776228172937,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.667308212262267,
+          "masked_psnr_db": 16.547205590197546,
+          "latency_ms": {
+            "p50": 152.4443356320262,
+            "p95": 154.3814366683364,
+            "mean": 152.56760484771803
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.00809521262567614,
+          "masked_mse": 0.14518403890542686,
+          "masked_mae": 0.2962158522568643,
+          "ssim": 0.9401857182383537,
+          "lpips_alex": 0.09462445117242169,
+          "outside_input_mae": 0.0,
+          "psnr_db": 20.917717397524683,
+          "masked_psnr_db": 8.380811260347937,
+          "latency_ms": {
+            "p50": 144.76324385032058,
+            "p95": 148.30136713571846,
+            "mean": 145.1367681438569
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe16": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.005996172256944672,
+        "masked_mse": 0.10639570255178417,
+        "masked_mae": 0.22527549225681773,
+        "ssim": 0.9512215393284956,
+        "lpips_alex": 0.07213631913631009,
+        "outside_input_mae": 0.0,
+        "psnr_db": 22.221258993117562,
+        "masked_psnr_db": 9.730759133542985,
+        "latency_ms": {
+          "p50": 1147.6843398995697,
+          "p95": 1181.975091341883,
+          "mean": 1150.890843209776
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.01090266056053224,
+          "masked_mse": 0.19022697392695895,
+          "masked_mae": 0.3322968017309904,
+          "ssim": 0.9345583592851957,
+          "lpips_alex": 0.09472198706741135,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.624675088701096,
+          "masked_psnr_db": 7.207279006634045,
+          "latency_ms": {
+            "p50": 1147.1611740998924,
+            "p95": 1179.997241171077,
+            "mean": 1151.5447744944443
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.010816062561578596,
+          "masked_mse": 0.12945489111977318,
+          "masked_mae": 0.2696172413416207,
+          "ssim": 0.9307006920377413,
+          "lpips_alex": 0.09466739775962196,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.659308093767564,
+          "masked_psnr_db": 8.878815362202342,
+          "latency_ms": {
+            "p50": 1149.4107344187796,
+            "p95": 1196.0802467539907,
+            "mean": 1155.0990359392017
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0017100327622756595,
+          "masked_mse": 0.028127727991280455,
+          "masked_mae": 0.1283712930356463,
+          "ssim": 0.9467439775665601,
+          "lpips_alex": 0.08330390511158232,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.669955689416284,
+          "masked_psnr_db": 15.508653464234838,
+          "latency_ms": {
+            "p50": 1151.2020071968436,
+            "p95": 1177.7408183086663,
+            "mean": 1154.8376922340442
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005559331433921955,
+          "masked_mse": 0.07777321716912411,
+          "masked_mae": 0.1708166329190135,
+          "ssim": 0.9928831284244856,
+          "lpips_alex": 0.015851986606624752,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.54977433600825,
+          "masked_psnr_db": 11.09169935635344,
+          "latency_ms": {
+            "p50": 1147.195796482265,
+            "p95": 1177.203748980537,
+            "mean": 1149.9221745568018
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 1137.8459953702986,
+            "p95": 1144.9177826289088,
+            "mean": 1135.2102344390005
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe16-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.004845987078510916,
+        "masked_mse": 0.08529647450995981,
+        "masked_mae": 0.2069026114186272,
+        "ssim": 0.9472749996930361,
+        "lpips_alex": 0.08411191788763972,
+        "outside_input_mae": 0.0,
+        "psnr_db": 23.14617748213141,
+        "masked_psnr_db": 10.690689188033083,
+        "latency_ms": {
+          "p50": 1112.7641419880092,
+          "p95": 1135.6124283280224,
+          "mean": 1113.9138154539978
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0013649106413140544,
+          "masked_mse": 0.02148014690465061,
+          "masked_mae": 0.1136545140761882,
+          "ssim": 0.9541451279073954,
+          "lpips_alex": 0.0735784906137269,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.648957803115323,
+          "masked_psnr_db": 16.679627527834242,
+          "latency_ms": {
+            "p50": 1119.8939685709774,
+            "p95": 1143.8327277079225,
+            "mean": 1119.4925386807881
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.008327063515707778,
+          "masked_mse": 0.149112802115269,
+          "masked_mae": 0.3001507087610662,
+          "ssim": 0.9404048714786768,
+          "lpips_alex": 0.09464534516155254,
+          "outside_input_mae": 0.0,
+          "psnr_db": 20.795081226941463,
+          "masked_psnr_db": 8.26485068489739,
+          "latency_ms": {
+            "p50": 1108.956562820822,
+            "p95": 1128.3390946686268,
+            "mean": 1108.3350922272075
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe2": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0060044921440563686,
+        "masked_mse": 0.10834562580445588,
+        "masked_mae": 0.22892344923942196,
+        "ssim": 0.9509105589240789,
+        "lpips_alex": 0.07304970264560022,
+        "outside_input_mae": 0.0,
+        "psnr_db": 22.215237190455923,
+        "masked_psnr_db": 9.651886175913692,
+        "latency_ms": {
+          "p50": 219.53666908666492,
+          "p95": 230.72433047927916,
+          "mean": 221.22412437952502
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.010888132187877394,
+          "masked_mse": 0.19040169403888285,
+          "masked_mae": 0.3334476773937543,
+          "ssim": 0.9343261073033015,
+          "lpips_alex": 0.09545928852943082,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.63046615200273,
+          "masked_psnr_db": 7.203291919364916,
+          "latency_ms": {
+            "p50": 219.59701692685485,
+            "p95": 225.63715265132487,
+            "mean": 220.02101154066622
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.01078879252906025,
+          "masked_mse": 0.1323217463796027,
+          "masked_mae": 0.27468895244722563,
+          "ssim": 0.9305653944611549,
+          "lpips_alex": 0.09497595865589877,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.670271584042208,
+          "masked_psnr_db": 8.783687759443415,
+          "latency_ms": {
+            "p50": 212.49068388715386,
+            "p95": 259.68723176047206,
+            "mean": 223.70709579748413
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0017521938034406048,
+          "masked_mse": 0.029076155294508983,
+          "masked_mae": 0.13126282269755998,
+          "ssim": 0.946072426935037,
+          "lpips_alex": 0.08527612321389218,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.564178598631894,
+          "masked_psnr_db": 15.364630202603148,
+          "latency_ms": {
+            "p50": 224.39243597909808,
+            "p95": 227.1594782359898,
+            "mean": 223.88829989358783
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005888500558472268,
+          "masked_mse": 0.08158290750482895,
+          "masked_mae": 0.17629434441914782,
+          "ssim": 0.9926783069968224,
+          "lpips_alex": 0.016487440183179086,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.29995279420832,
+          "masked_psnr_db": 10.884008210733205,
+          "latency_ms": {
+            "p50": 218.99459091946483,
+            "p95": 221.7034448403865,
+            "mean": 219.32086907327175
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 217.52394689247012,
+            "p95": 221.07426994480193,
+            "mean": 217.14256680570543
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe2-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.004917399243140608,
+        "masked_mse": 0.0866323501777515,
+        "masked_mae": 0.20960910007124767,
+        "ssim": 0.9469975177198648,
+        "lpips_alex": 0.0850661414951901,
+        "outside_input_mae": 0.0,
+        "psnr_db": 23.082645299538914,
+        "masked_psnr_db": 10.623199038234999,
+        "latency_ms": {
+          "p50": 220.1697127893567,
+          "p95": 226.1210097000003,
+          "mean": 218.909395247465
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0013967994070753775,
+          "masked_mse": 0.02240139503919636,
+          "masked_mae": 0.11620245955418795,
+          "ssim": 0.9539279453456402,
+          "lpips_alex": 0.07471196544065606,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.548659579912737,
+          "masked_psnr_db": 16.497249352837017,
+          "latency_ms": {
+            "p50": 222.7161913178861,
+            "p95": 226.2637629173696,
+            "mean": 223.0580653413199
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.008437999079205838,
+          "masked_mse": 0.15086330531630665,
+          "masked_mae": 0.3030157405883074,
+          "ssim": 0.9400670900940895,
+          "lpips_alex": 0.09542031754972413,
+          "outside_input_mae": 0.0,
+          "psnr_db": 20.737605263463927,
+          "masked_psnr_db": 8.214163814079074,
+          "latency_ms": {
+            "p50": 214.39151465892792,
+            "p95": 218.84781001135707,
+            "mean": 214.7607251536101
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe32": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.00595335206806021,
+        "masked_mse": 0.10499369801865062,
+        "masked_mae": 0.2233401576328712,
+        "ssim": 0.9513078605135282,
+        "lpips_alex": 0.07171394297589966,
+        "outside_input_mae": 0.0,
+        "psnr_db": 22.252384334746882,
+        "masked_psnr_db": 9.788367675763636,
+        "latency_ms": {
+          "p50": 2209.5639682374895,
+          "p95": 2266.9199601281434,
+          "mean": 2208.9284226143113
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.010827941699972143,
+          "masked_mse": 0.1888384991325438,
+          "masked_mae": 0.3306370470672846,
+          "ssim": 0.934657501677672,
+          "lpips_alex": 0.09431077058737476,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.65454091232576,
+          "masked_psnr_db": 7.239094599514615,
+          "latency_ms": {
+            "p50": 2203.182941302657,
+            "p95": 2224.6646261774004,
+            "mean": 2198.221785482019
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.010746634691983559,
+          "masked_mse": 0.12788442954964316,
+          "masked_mae": 0.26740074157714844,
+          "ssim": 0.9307695056001345,
+          "lpips_alex": 0.0942866663208406,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.687275137499864,
+          "masked_psnr_db": 8.931823294252892,
+          "latency_ms": {
+            "p50": 2183.1540926359594,
+            "p95": 2223.477637115866,
+            "mean": 2184.721074338692
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.001700687785463136,
+          "masked_mse": 0.027840119592535,
+          "masked_mae": 0.1276086731813848,
+          "ssim": 0.9468394244710604,
+          "lpips_alex": 0.08273614426919569,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.693754074314903,
+          "masked_psnr_db": 15.553289034628236,
+          "latency_ms": {
+            "p50": 2210.3937338106334,
+            "p95": 2273.184300214052,
+            "mean": 2215.0574657910815
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005381440948220018,
+          "masked_mse": 0.07541174379988054,
+          "masked_mae": 0.16771416870566705,
+          "ssim": 0.9929650103052458,
+          "lpips_alex": 0.015522190726187546,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.69101420974718,
+          "masked_psnr_db": 11.225610165926376,
+          "latency_ms": {
+            "p50": 2231.031655333936,
+            "p95": 2265.080518228933,
+            "mean": 2228.565908386372
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 2230.8882088400424,
+            "p95": 2259.7038025502115,
+            "mean": 2227.2233355324715
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe32-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.004795251460379291,
+        "masked_mse": 0.08445246938572382,
+        "masked_mae": 0.20564076051232405,
+        "ssim": 0.9473471194505692,
+        "lpips_alex": 0.08360925453234813,
+        "outside_input_mae": 0.0,
+        "psnr_db": 23.19188613729669,
+        "masked_psnr_db": 10.73387647159706,
+        "latency_ms": {
+          "p50": 2175.9787863120437,
+          "p95": 2214.979078620672,
+          "mean": 2176.265877642436
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0013555440844754685,
+          "masked_mse": 0.02126058089925209,
+          "masked_mae": 0.112982100865338,
+          "ssim": 0.9541988763958216,
+          "lpips_alex": 0.0730356525091338,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.678863538982455,
+          "masked_psnr_db": 16.72424873496016,
+          "latency_ms": {
+            "p50": 2179.185340180993,
+            "p95": 2214.9035073816776,
+            "mean": 2181.727181421593
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.008234958836283113,
+          "masked_mse": 0.14764435787219554,
+          "masked_mae": 0.2982994201593101,
+          "ssim": 0.9404953625053167,
+          "lpips_alex": 0.09418285655556247,
+          "outside_input_mae": 0.0,
+          "psnr_db": 20.84338567377017,
+          "masked_psnr_db": 8.307831446473632,
+          "latency_ms": {
+            "p50": 2167.355874553323,
+            "p95": 2215.8579083159566,
+            "mean": 2170.804573863279
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe4": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.006115176340674526,
+        "masked_mse": 0.11073934522907318,
+        "masked_mae": 0.2317094927711878,
+        "ssim": 0.9507585658381382,
+        "lpips_alex": 0.07360074629044296,
+        "outside_input_mae": 0.0,
+        "psnr_db": 22.13591014886459,
+        "masked_psnr_db": 9.556980486788904,
+        "latency_ms": {
+          "p50": 352.84739593043923,
+          "p95": 371.4690158609301,
+          "mean": 354.3312349960346
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.011091576453812499,
+          "masked_mse": 0.19399561864944795,
+          "masked_mae": 0.3369936750580867,
+          "ssim": 0.9342343260844549,
+          "lpips_alex": 0.09592973984157045,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.550067228738445,
+          "masked_psnr_db": 7.1220807840923275,
+          "latency_ms": {
+            "p50": 352.5024321861565,
+            "p95": 363.60735706984997,
+            "mean": 353.6586766131222
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.010979333671618482,
+          "masked_mse": 0.1345441737988343,
+          "masked_mae": 0.27726546690488857,
+          "ssim": 0.9304761290550232,
+          "lpips_alex": 0.0956047984242711,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.59424016126389,
+          "masked_psnr_db": 8.711351038593554,
+          "latency_ms": {
+            "p50": 347.8123056702316,
+            "p95": 395.54881821386516,
+            "mean": 357.2613704018295
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0017793320718434795,
+          "masked_mse": 0.02949844595665733,
+          "masked_mae": 0.13211001517872015,
+          "ssim": 0.9457529286543528,
+          "lpips_alex": 0.08586438656008492,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.497429931690412,
+          "masked_psnr_db": 15.302008630125485,
+          "latency_ms": {
+            "p50": 356.8027773872018,
+            "p95": 360.93332255259156,
+            "mean": 356.0609148892884
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006104631654236433,
+          "masked_mse": 0.08491914251135313,
+          "masked_mae": 0.18046881394305578,
+          "ssim": 0.9925708795587221,
+          "lpips_alex": 0.017004060335845377,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.143405357090515,
+          "masked_psnr_db": 10.709943998624665,
+          "latency_ms": {
+            "p50": 351.576978340745,
+            "p95": 357.9991317819804,
+            "mean": 351.89525492023677
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 348.3996307477355,
+            "p95": 363.88401431031525,
+            "mean": 351.2286813153575
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe4-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.005032566890875501,
+        "masked_mse": 0.08841949139241478,
+        "masked_mae": 0.21180063355132006,
+        "ssim": 0.9468500716611743,
+        "lpips_alex": 0.08567064152884996,
+        "outside_input_mae": 0.0,
+        "psnr_db": 22.982104439315968,
+        "masked_psnr_db": 10.534519875765259,
+        "latency_ms": {
+          "p50": 342.16385753825307,
+          "p95": 349.83735168352723,
+          "mean": 341.76721175026614
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0014131859183237339,
+          "masked_mse": 0.022617732924118172,
+          "masked_mae": 0.11673415143741295,
+          "ssim": 0.9537242315709591,
+          "lpips_alex": 0.07521260801877361,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.49800698738443,
+          "masked_psnr_db": 16.455509284949237,
+          "latency_ms": {
+            "p50": 345.6441671587527,
+            "p95": 350.703827990219,
+            "mean": 346.1189044173807
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.008651947863427267,
+          "masked_mse": 0.1542212498607114,
+          "masked_mae": 0.3068671156652272,
+          "ssim": 0.9399759117513895,
+          "lpips_alex": 0.0961286750389263,
+          "outside_input_mae": 0.0,
+          "psnr_db": 20.628861062803416,
+          "masked_psnr_db": 8.118557815287947,
+          "latency_ms": {
+            "p50": 336.8083415552974,
+            "p95": 342.17387549579144,
+            "mean": 337.4155190831516
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe8": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.006041952460363653,
+        "masked_mse": 0.10800621301261042,
+        "masked_mae": 0.22760073061120542,
+        "ssim": 0.9510611041138569,
+        "lpips_alex": 0.0726788510572381,
+        "outside_input_mae": 0.0,
+        "psnr_db": 22.188226961900078,
+        "masked_psnr_db": 9.66551261184508,
+        "latency_ms": {
+          "p50": 598.8311064429581,
+          "p95": 620.3071035910398,
+          "mean": 601.2394975405186
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.01097985739155168,
+          "masked_mse": 0.19170772447250783,
+          "masked_mae": 0.33413327888896066,
+          "ssim": 0.9344215219219526,
+          "lpips_alex": 0.09515822236426175,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.594033005475282,
+          "masked_psnr_db": 7.1736038775730755,
+          "latency_ms": {
+            "p50": 598.453170619905,
+            "p95": 613.1239897571504,
+            "mean": 601.1613834804544
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0108786703458937,
+          "masked_mse": 0.13126889439687753,
+          "masked_mae": 0.27246003070225316,
+          "ssim": 0.9306137785315514,
+          "lpips_alex": 0.0950037819990636,
+          "outside_input_mae": 0.0,
+          "psnr_db": 19.63424183381415,
+          "masked_psnr_db": 8.818381725565054,
+          "latency_ms": {
+            "p50": 592.7881496027112,
+            "p95": 649.2551946546882,
+            "mean": 604.7749562421814
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0017329058473478653,
+          "masked_mse": 0.028585957867714267,
+          "masked_mae": 0.12964960373938084,
+          "ssim": 0.9464179848631223,
+          "lpips_alex": 0.0842980623128824,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.612250328360428,
+          "masked_psnr_db": 15.438472507230008,
+          "latency_ms": {
+            "p50": 602.7816198766232,
+            "p95": 606.486624898389,
+            "mean": 602.9237864228586
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005763762566613669,
+          "masked_mse": 0.080462275313342,
+          "masked_mae": 0.17416000911422694,
+          "ssim": 0.9927911311388016,
+          "lpips_alex": 0.016255337552744702,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.39293917888125,
+          "masked_psnr_db": 10.944076906057049,
+          "latency_ms": {
+            "p50": 597.3147787153721,
+            "p95": 613.3426668588072,
+            "mean": 599.8132758152982
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 592.5929821096361,
+            "p95": 605.8618083130568,
+            "mean": 593.8086739430825
+          }
+        }
+      }
+    },
+    "pretrained/lbm-nfe8-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.004913321477559407,
+        "masked_mse": 0.08641004339006031,
+        "masked_mae": 0.20866088900947943,
+        "ssim": 0.9471511021256447,
+        "lpips_alex": 0.08467985919560306,
+        "outside_input_mae": 0.0,
+        "psnr_db": 23.08624819141692,
+        "masked_psnr_db": 10.634357767874395,
+        "latency_ms": {
+          "p50": 608.3195507526398,
+          "p95": 618.8950326293707,
+          "mean": 607.858900577412
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0013788361051467746,
+          "masked_mse": 0.021833003804204054,
+          "masked_mae": 0.1146604047389701,
+          "ssim": 0.9540542121976614,
+          "lpips_alex": 0.07413476941292174,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.604873530123385,
+          "masked_psnr_db": 16.60886509556695,
+          "latency_ms": {
+            "p50": 610.3933807462454,
+            "p95": 622.0154730603099,
+            "mean": 611.7101649579126
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.00844780684997204,
+          "masked_mse": 0.15098708297591656,
+          "masked_mae": 0.30266137327998877,
+          "ssim": 0.940247992053628,
+          "lpips_alex": 0.09522494897828437,
+          "outside_input_mae": 0.0,
+          "psnr_db": 20.73256024373506,
+          "masked_psnr_db": 8.210602052381917,
+          "latency_ms": {
+            "p50": 602.272211574018,
+            "p95": 617.3600678797811,
+            "mean": 604.0076361969113
+          }
+        }
+      }
+    },
+    "pretrained/sdxl-inpaint": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.003909080349548806,
+        "masked_mse": 0.09423136267772254,
+        "masked_mae": 0.23159833357203752,
+        "ssim": 0.9492864217609167,
+        "lpips_alex": 0.06984464985362138,
+        "outside_input_mae": 0.0,
+        "psnr_db": 24.079254027304447,
+        "masked_psnr_db": 10.258045285131981,
+        "latency_ms": {
+          "p50": 1122.6073331199586,
+          "p95": 1153.2040332444012,
+          "mean": 1126.3987289448442
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.006432278494078976,
+          "masked_mse": 0.11903426268448432,
+          "masked_mae": 0.26189608716716367,
+          "ssim": 0.9407631829380989,
+          "lpips_alex": 0.07910530602869888,
+          "outside_input_mae": 0.0,
+          "psnr_db": 21.916351604935308,
+          "masked_psnr_db": 9.243280137917836,
+          "latency_ms": {
+            "p50": 1122.1818435005844,
+            "p95": 1147.093302430585,
+            "mean": 1124.7747976643343
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0050295738216163954,
+          "masked_mse": 0.06300791162842263,
+          "masked_mae": 0.1789919688987235,
+          "ssim": 0.9399152075250944,
+          "lpips_alex": 0.06557016414687193,
+          "outside_input_mae": 0.0,
+          "psnr_db": 22.98468813107434,
+          "masked_psnr_db": 12.006049146601088,
+          "latency_ms": {
+            "p50": 1121.4194032363594,
+            "p95": 1171.550488146022,
+            "mean": 1131.975914662083
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00328257042686649,
+          "masked_mse": 0.0676977972034365,
+          "masked_mae": 0.1960176524395744,
+          "ssim": 0.9290177971124649,
+          "lpips_alex": 0.10518610628787428,
+          "outside_input_mae": 0.0,
+          "psnr_db": 24.83785947440651,
+          "masked_psnr_db": 11.694254624515821,
+          "latency_ms": {
+            "p50": 1122.246612329036,
+            "p95": 1142.0872619841248,
+            "mean": 1124.4058539935697
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0008918986556333645,
+          "masked_mse": 0.12718547919454673,
+          "masked_mae": 0.28948762578268844,
+          "ssim": 0.9874494994680086,
+          "lpips_alex": 0.029517022951040417,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.49684490690773,
+          "masked_psnr_db": 8.955624693925097,
+          "latency_ms": {
+            "p50": 1133.804012555629,
+            "p95": 1147.0806962810457,
+            "mean": 1133.1972938884671
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 1107.2658831253648,
+            "p95": 1119.2748396191746,
+            "mean": 1108.8808400866885
+          }
+        }
+      }
+    },
+    "pretrained/sdxl-turbo": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.004038285153877534,
+        "masked_mse": 0.07840951829484766,
+        "masked_mae": 0.19447734399000183,
+        "ssim": 0.9506030001988014,
+        "lpips_alex": 0.06953600288549448,
+        "outside_input_mae": 0.0,
+        "psnr_db": 23.938030176402634,
+        "masked_psnr_db": 11.056312142030936,
+        "latency_ms": {
+          "p50": 388.1578636355698,
+          "p95": 398.446906497702,
+          "mean": 386.86781545618067
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.006207175334566273,
+          "masked_mse": 0.10508731675023834,
+          "masked_mae": 0.24579596146941185,
+          "ssim": 0.9396820639570554,
+          "lpips_alex": 0.08705681702122092,
+          "outside_input_mae": 0.0,
+          "psnr_db": 22.071059868912023,
+          "masked_psnr_db": 9.784496968906335,
+          "latency_ms": {
+            "p50": 388.80383409559727,
+            "p95": 396.3440497405827,
+            "mean": 389.64897335972637
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.006383583860198883,
+          "masked_mse": 0.079263467361064,
+          "masked_mae": 0.20919897174462676,
+          "ssim": 0.9347234790523847,
+          "lpips_alex": 0.08686815382437392,
+          "outside_input_mae": 0.0,
+          "psnr_db": 21.949354319815622,
+          "masked_psnr_db": 11.009269334800056,
+          "latency_ms": {
+            "p50": 364.26724307239056,
+            "p95": 433.73413183726365,
+            "mean": 377.476474425445
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.002955602622629764,
+          "masked_mse": 0.04405753236884872,
+          "masked_mae": 0.14662418809408942,
+          "ssim": 0.9355532675981522,
+          "lpips_alex": 0.08801876749688138,
+          "outside_input_mae": 0.0,
+          "psnr_db": 25.293539567454516,
+          "masked_psnr_db": 13.559798310300943,
+          "latency_ms": {
+            "p50": 394.1988064907491,
+            "p95": 396.8561803456396,
+            "mean": 394.3359699721138
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006067787981152151,
+          "masked_mse": 0.08522975669923956,
+          "masked_mae": 0.17629025465187928,
+          "ssim": 0.9924531901876131,
+          "lpips_alex": 0.01620027319950168,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.16969602609162,
+          "masked_psnr_db": 10.694087513125174,
+          "latency_ms": {
+            "p50": 385.42522909119725,
+            "p95": 389.35974799096584,
+            "mean": 386.08141941949725
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 387.1731520630419,
+            "p95": 390.62852379865944,
+            "mean": 386.7246647520612
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe1": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0003431197957103708,
+        "masked_mse": 0.006062488158477208,
+        "masked_mae": 0.04329274920746684,
+        "ssim": 0.981709855919083,
+        "lpips_alex": 0.01880282818385126,
+        "outside_input_mae": 0.0,
+        "psnr_db": 34.64554225342908,
+        "masked_psnr_db": 22.17349096672241,
+        "latency_ms": {
+          "p50": 230.47419404610991,
+          "p95": 237.23192573525012,
+          "mean": 221.65431522039904
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00046059464542243705,
+          "masked_mse": 0.006988124077906832,
+          "masked_mae": 0.04490454134065658,
+          "ssim": 0.9822377810875574,
+          "lpips_alex": 0.017596828067325987,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.36681115171192,
+          "masked_psnr_db": 21.556393924882094,
+          "latency_ms": {
+            "p50": 230.62769044190645,
+            "p95": 233.30358020029962,
+            "mean": 230.91981431934983
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005611811991297344,
+          "masked_mse": 0.0072959854393654195,
+          "masked_mae": 0.048524853346558906,
+          "ssim": 0.974654532968998,
+          "lpips_alex": 0.024543776217077113,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.508968872712344,
+          "masked_psnr_db": 21.369160414024417,
+          "latency_ms": {
+            "p50": 177.22004046663642,
+            "p95": 239.88677272573108,
+            "mean": 183.8100691869234
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00030497746964404843,
+          "masked_mse": 0.004249603545758873,
+          "masked_mae": 0.04117946819557498,
+          "ssim": 0.9721849287549654,
+          "lpips_alex": 0.030509180573668953,
+          "outside_input_mae": 0.0,
+          "psnr_db": 35.157322431800495,
+          "masked_psnr_db": 23.716515842839033,
+          "latency_ms": {
+            "p50": 237.0528499595821,
+            "p95": 237.47719409875572,
+            "mean": 237.09221929311752
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 4.572586864526329e-05,
+          "masked_mse": 0.0057162395708777085,
+          "masked_mae": 0.038562133947076895,
+          "ssim": 0.9977621808648109,
+          "lpips_alex": 0.002561527877332992,
+          "outside_input_mae": 0.0,
+          "psnr_db": 43.3983803556699,
+          "masked_psnr_db": 22.42889577968908,
+          "latency_ms": {
+            "p50": 230.42857414111495,
+            "p95": 230.7141718454659,
+            "mean": 230.42468718873957
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 230.31263379380107,
+            "p95": 230.81270470283926,
+            "mean": 230.39525700733066
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe1-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.00044767102323106656,
+        "masked_mse": 0.007308822736831644,
+        "masked_mae": 0.051025576307438314,
+        "ssim": 0.9744768710806966,
+        "lpips_alex": 0.029782007667563448,
+        "outside_input_mae": 0.0,
+        "psnr_db": 33.49041015641403,
+        "masked_psnr_db": 21.361525710684717,
+        "latency_ms": {
+          "p50": 235.57445826008916,
+          "p95": 237.53035585395992,
+          "mean": 233.7984627665719
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0004965969049806063,
+          "masked_mse": 0.006902142997660121,
+          "masked_mae": 0.05012364935828373,
+          "ssim": 0.9696340057998896,
+          "lpips_alex": 0.03315324764480465,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.03995991495173,
+          "masked_psnr_db": 21.610160472973007,
+          "latency_ms": {
+            "p50": 237.2420779429376,
+            "p95": 237.7335955388844,
+            "mean": 237.31332496390678
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.00039874514148152684,
+          "masked_mse": 0.0077155024760031665,
+          "masked_mae": 0.0519275032565929,
+          "ssim": 0.9793197363615036,
+          "lpips_alex": 0.026410767690322245,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.99304595572676,
+          "masked_psnr_db": 21.126357850318914,
+          "latency_ms": {
+            "p50": 230.0607869401574,
+            "p95": 231.32494906894863,
+            "mean": 230.28360056923702
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe16": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0005213810484206253,
+        "masked_mse": 0.008767299422383227,
+        "masked_mae": 0.04833057144423947,
+        "ssim": 0.97842530036966,
+        "lpips_alex": 0.017725752230404623,
+        "outside_input_mae": 0.0,
+        "psnr_db": 32.828447589673246,
+        "masked_psnr_db": 20.571341610892993,
+        "latency_ms": {
+          "p50": 3617.8815462626517,
+          "p95": 3627.3554963991046,
+          "mean": 3418.35940678397
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.000720286378206462,
+          "masked_mse": 0.010590266705548856,
+          "masked_mae": 0.049324577868295215,
+          "ssim": 0.9804539531469345,
+          "lpips_alex": 0.01275610700637723,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.424947983646486,
+          "masked_psnr_db": 19.750931024713978,
+          "latency_ms": {
+            "p50": 3617.7050066180527,
+            "p95": 3621.9925058074296,
+            "mean": 3618.416659068316
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.000805987432436576,
+          "masked_mse": 0.010077441849110377,
+          "masked_mae": 0.05303373688366264,
+          "ssim": 0.9710019280513128,
+          "lpips_alex": 0.01867279365160357,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.936717299889523,
+          "masked_psnr_db": 19.966496992213855,
+          "latency_ms": {
+            "p50": 2597.643369343132,
+            "p95": 3561.6278807632616,
+            "mean": 2711.204797689182
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005049744783036658,
+          "masked_mse": 0.0078072176535594435,
+          "masked_mae": 0.05661948428799709,
+          "ssim": 0.9640637710690498,
+          "lpips_alex": 0.03856355899673266,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.96730570815945,
+          "masked_psnr_db": 21.07503712985485,
+          "latency_ms": {
+            "p50": 3625.8651283569634,
+            "p95": 3628.367601847276,
+            "mean": 3626.080921269022
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 5.427590473579732e-05,
+          "masked_mse": 0.006594271481314233,
+          "masked_mae": 0.03434448673700293,
+          "ssim": 0.9981815492113432,
+          "lpips_alex": 0.0009105492669050363,
+          "outside_input_mae": 0.0,
+          "psnr_db": 42.65392928472538,
+          "masked_psnr_db": 21.808331772399253,
+          "latency_ms": {
+            "p50": 3617.7141861990094,
+            "p95": 3619.292034767568,
+            "mean": 3617.874989480091
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 3618.2002015411854,
+            "p95": 3619.455624371767,
+            "mean": 3618.079926042507
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe16-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.00075354734298827,
+        "masked_mse": 0.011887881276834378,
+        "masked_mae": 0.0629901595384581,
+        "ssim": 0.968820171430707,
+        "lpips_alex": 0.024989337913893905,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.228894571480698,
+        "masked_psnr_db": 19.248955408204758,
+        "latency_ms": {
+          "p50": 3619.953476358205,
+          "p95": 3624.134161043912,
+          "mean": 3619.3172711646184
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0008557571324843138,
+          "masked_mse": 0.011962852586293593,
+          "masked_mae": 0.06582796789007261,
+          "ssim": 0.9618107359856367,
+          "lpips_alex": 0.03432747791521251,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.676494724580714,
+          "masked_psnr_db": 19.221652488786233,
+          "latency_ms": {
+            "p50": 3622.860414441675,
+            "p95": 3624.4938713032752,
+            "mean": 3622.947054391261
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0006513375534922261,
+          "masked_mse": 0.011812909967375163,
+          "masked_mae": 0.06015235118684359,
+          "ssim": 0.9758296068757772,
+          "lpips_alex": 0.0156511979125753,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.86193881438573,
+          "masked_psnr_db": 19.27643106018833,
+          "latency_ms": {
+            "p50": 3615.3879878111184,
+            "p95": 3618.1296655908227,
+            "mean": 3615.6874879379757
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe2": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.00035753806625438145,
+        "masked_mse": 0.00612122907561267,
+        "masked_mae": 0.041146325131800644,
+        "ssim": 0.9821008139600357,
+        "lpips_alex": 0.017129260045606998,
+        "outside_input_mae": 0.0,
+        "psnr_db": 34.46677713068122,
+        "masked_psnr_db": 22.131613675334947,
+        "latency_ms": {
+          "p50": 456.221351865679,
+          "p95": 463.03873830474913,
+          "mean": 434.5853233934139
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00047460110825644125,
+          "masked_mse": 0.0071433339023011895,
+          "masked_mae": 0.04228043525169293,
+          "ssim": 0.9833191459377607,
+          "lpips_alex": 0.015003477596716644,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.23671251982365,
+          "masked_psnr_db": 21.460990490861974,
+          "latency_ms": {
+            "p50": 456.0322337783873,
+            "p95": 458.9798021130264,
+            "mean": 456.4191949320957
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005788052025786546,
+          "masked_mse": 0.007446116776918643,
+          "masked_mae": 0.04611239896621555,
+          "ssim": 0.9754559223850569,
+          "lpips_alex": 0.021700533811516227,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.374675738884406,
+          "masked_psnr_db": 21.28070157054815,
+          "latency_ms": {
+            "p50": 337.88324519991875,
+            "p95": 458.26959814876307,
+            "mean": 351.8403545798113
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0003345322740907856,
+          "masked_mse": 0.004751417987790774,
+          "masked_mae": 0.043863258169343076,
+          "ssim": 0.9712454328934351,
+          "lpips_alex": 0.030672353377061274,
+          "outside_input_mae": 0.0,
+          "psnr_db": 34.75561977198418,
+          "masked_psnr_db": 23.231767625073132,
+          "latency_ms": {
+            "p50": 462.7823098562658,
+            "p95": 463.0913821514696,
+            "mean": 462.829092827936
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 4.2213680091644314e-05,
+          "masked_mse": 0.005144047635440074,
+          "masked_mae": 0.03232920813995103,
+          "ssim": 0.9983827546238899,
+          "lpips_alex": 0.0011406753971338428,
+          "outside_input_mae": 0.0,
+          "psnr_db": 43.74546785400048,
+          "masked_psnr_db": 22.886950183666922,
+          "latency_ms": {
+            "p50": 456.30965009331703,
+            "p95": 456.69069215655327,
+            "mean": 456.2816348237296
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 456.3188427127898,
+            "p95": 457.7614259906113,
+            "mean": 456.5273562135796
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe2-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0004722749881658217,
+        "masked_mse": 0.0076385435240808874,
+        "masked_mae": 0.05085937591502443,
+        "ssim": 0.9743104437366128,
+        "lpips_alex": 0.026281854591843512,
+        "outside_input_mae": 0.0,
+        "psnr_db": 33.258050541887066,
+        "masked_psnr_db": 21.16989442439422,
+        "latency_ms": {
+          "p50": 461.2660971470177,
+          "p95": 465.2257177513093,
+          "mean": 459.76747138774954
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0005243711950413399,
+          "masked_mse": 0.007320217579945165,
+          "masked_mae": 0.05144704593112692,
+          "ssim": 0.9689267575740814,
+          "lpips_alex": 0.03051396984665189,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.803611731569895,
+          "masked_psnr_db": 21.354760101485457,
+          "latency_ms": {
+            "p50": 462.89169136434793,
+            "p95": 465.44460635632277,
+            "mean": 463.3725031162612
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0004201787812903035,
+          "masked_mse": 0.00795686946821661,
+          "masked_mae": 0.05027170589892194,
+          "ssim": 0.9796941298991442,
+          "lpips_alex": 0.022049739337035135,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.76565882918191,
+          "masked_psnr_db": 20.992577664454217,
+          "latency_ms": {
+            "p50": 455.9043305926025,
+            "p95": 457.64999124221504,
+            "mean": 456.16243965923786
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe32": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0005523127656976342,
+        "masked_mse": 0.009270233476608306,
+        "masked_mae": 0.04982489358371822,
+        "ssim": 0.9777411092072725,
+        "lpips_alex": 0.0181692846995342,
+        "outside_input_mae": 0.0,
+        "psnr_db": 32.5781491873908,
+        "masked_psnr_db": 20.329093277405352,
+        "latency_ms": {
+          "p50": 7224.62765686214,
+          "p95": 7242.61988629587,
+          "mean": 6822.040609023707
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0007612095810145547,
+          "masked_mse": 0.01119280667141235,
+          "masked_mae": 0.05085438625731816,
+          "ssim": 0.9798240313927332,
+          "lpips_alex": 0.012867312330248145,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.184957540745,
+          "masked_psnr_db": 19.510609975585403,
+          "latency_ms": {
+            "p50": 7224.890307057649,
+            "p95": 7228.944244235754,
+            "mean": 7225.481550015199
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0008560078325518342,
+          "masked_mse": 0.010619007924105972,
+          "masked_mae": 0.054691475078774,
+          "ssim": 0.969945194820563,
+          "lpips_alex": 0.019001225373623736,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.675222614694846,
+          "masked_psnr_db": 19.739160551200776,
+          "latency_ms": {
+            "p50": 5172.5567588582635,
+            "p95": 7096.639966499059,
+            "mean": 5400.556843029335
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.000535456232114484,
+          "masked_mse": 0.008378881062526489,
+          "masked_mae": 0.05841163778677583,
+          "ssim": 0.9630959232648214,
+          "lpips_alex": 0.039877536367081724,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.71276022363406,
+          "masked_psnr_db": 20.76813974307229,
+          "latency_ms": {
+            "p50": 7231.5569361671805,
+            "p95": 7233.865391789004,
+            "mean": 7231.805320712738
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 5.657741710966372e-05,
+          "masked_mse": 0.006890238248388414,
+          "masked_mae": 0.03534207521200491,
+          "ssim": 0.9980992873509725,
+          "lpips_alex": 0.000931064727183184,
+          "outside_input_mae": 0.0,
+          "psnr_db": 42.473568829770294,
+          "masked_psnr_db": 21.61765760941211,
+          "latency_ms": {
+            "p50": 7223.95065240562,
+            "p95": 7248.690066626295,
+            "mean": 7229.04203106494
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 7224.085000343621,
+            "p95": 7227.695697173476,
+            "mean": 7224.593991568933
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe32-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.000806018489910798,
+        "masked_mse": 0.012675787709213182,
+        "masked_mae": 0.06510226771933958,
+        "ssim": 0.9679480502381921,
+        "lpips_alex": 0.025623044228723302,
+        "outside_input_mae": 0.0,
+        "psnr_db": 30.93654995447855,
+        "masked_psnr_db": 18.970250428715538,
+        "latency_ms": {
+          "p50": 7234.143511392176,
+          "p95": 7239.578786958009,
+          "mean": 7234.016691785655
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0009175506712608694,
+          "masked_mse": 0.012817509412343497,
+          "masked_mae": 0.06809832178987563,
+          "ssim": 0.9608420692384243,
+          "lpips_alex": 0.03549514041515067,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.373699427256454,
+          "masked_psnr_db": 18.921963549698848,
+          "latency_ms": {
+            "p50": 7237.445572391152,
+            "p95": 7239.708826551214,
+            "mean": 7237.5919538899325
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0006944863085607267,
+          "masked_mse": 0.012534066006082867,
+          "masked_mae": 0.06210621364880353,
+          "ssim": 0.9750540312379599,
+          "lpips_alex": 0.01575094804229593,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.58336311733619,
+          "masked_psnr_db": 19.019080225766828,
+          "latency_ms": {
+            "p50": 7230.166621971875,
+            "p95": 7232.806405657902,
+            "mean": 7230.4414296813775
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe4": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.00041087095379355176,
+        "masked_mse": 0.006957042286937091,
+        "masked_mae": 0.04308579081407515,
+        "ssim": 0.9809019460032383,
+        "lpips_alex": 0.016917517318821258,
+        "outside_input_mae": 0.0,
+        "psnr_db": 33.862945597677225,
+        "masked_psnr_db": 21.575753568654893,
+        "latency_ms": {
+          "p50": 907.5465756468475,
+          "p95": 914.4266851712018,
+          "mean": 860.419015865773
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.000558558998591252,
+          "masked_mse": 0.008314887284844493,
+          "masked_mae": 0.04401864538279673,
+          "ssim": 0.9825818886359533,
+          "lpips_alex": 0.01348302745706557,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.529309471511425,
+          "masked_psnr_db": 20.8014363362448,
+          "latency_ms": {
+            "p50": 907.4852243065834,
+            "p95": 910.3374359197915,
+            "mean": 907.6403908741971
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006445883033521227,
+          "masked_mse": 0.008226265397752286,
+          "masked_mae": 0.047647658619098365,
+          "ssim": 0.9743550270795822,
+          "lpips_alex": 0.019542778033610375,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.907175794251714,
+          "masked_psnr_db": 20.847972832878185,
+          "latency_ms": {
+            "p50": 660.9939858317375,
+            "p95": 901.8057677894828,
+            "mean": 688.5698588642603
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00039479070862095494,
+          "masked_mse": 0.005781289205212185,
+          "masked_mae": 0.049049156019464135,
+          "ssim": 0.9682360390822092,
+          "lpips_alex": 0.033734473846076675,
+          "outside_input_mae": 0.0,
+          "psnr_db": 34.036330769804465,
+          "masked_psnr_db": 22.379753047839912,
+          "latency_ms": {
+            "p50": 914.0419205650687,
+            "p95": 914.8112427908927,
+            "mean": 914.0996462277448
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 4.5545804609877415e-05,
+          "masked_mse": 0.005505727259939401,
+          "masked_mae": 0.031627703234941386,
+          "ssim": 0.9984348292152087,
+          "lpips_alex": 0.0009097899385324126,
+          "outside_input_mae": 0.0,
+          "psnr_db": 43.41551621296784,
+          "masked_psnr_db": 22.591853062803402,
+          "latency_ms": {
+            "p50": 907.4877696111798,
+            "p95": 908.4965598769486,
+            "mean": 907.5609327604374
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 907.908895984292,
+            "p95": 909.1834579594433,
+            "mean": 908.029485338678
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe4-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.000561722827590927,
+        "masked_mse": 0.00900846133754385,
+        "masked_mae": 0.05494300276041031,
+        "ssim": 0.9722676975652575,
+        "lpips_alex": 0.024608494819631233,
+        "outside_input_mae": 0.0,
+        "psnr_db": 32.50477926675168,
+        "masked_psnr_db": 20.453493810163504,
+        "latency_ms": {
+          "p50": 912.801690865308,
+          "p95": 915.1711623650044,
+          "mean": 911.2698255776195
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0006270485853576702,
+          "masked_mse": 0.008822686236271693,
+          "masked_mae": 0.0567099399631843,
+          "ssim": 0.9659995418041945,
+          "lpips_alex": 0.031025102121930104,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.02698807597894,
+          "masked_psnr_db": 20.543991654382154,
+          "latency_ms": {
+            "p50": 914.6701670251787,
+            "p95": 915.3624126687646,
+            "mean": 914.7438334475737
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0004963970698241837,
+          "masked_mse": 0.009194236438816006,
+          "masked_mae": 0.05317606555763632,
+          "ssim": 0.9785358533263206,
+          "lpips_alex": 0.01819188751733236,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.04170790756998,
+          "masked_psnr_db": 20.36484332133156,
+          "latency_ms": {
+            "p50": 907.4799339286983,
+            "p95": 910.2010578848422,
+            "mean": 907.7958177076653
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe8": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0004730741101022229,
+        "masked_mse": 0.007981419141932141,
+        "masked_mae": 0.0460128658899824,
+        "ssim": 0.9795070036003987,
+        "lpips_alex": 0.017201139410047972,
+        "outside_input_mae": 0.0,
+        "psnr_db": 33.2507081890854,
+        "masked_psnr_db": 20.979198817427765,
+        "latency_ms": {
+          "p50": 1810.5731518007815,
+          "p95": 1817.929910030216,
+          "mean": 1712.5234278695036
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006532044880221596,
+          "masked_mse": 0.009618603511626134,
+          "masked_mae": 0.04692667105700821,
+          "ssim": 0.9814115886886915,
+          "lpips_alex": 0.012821088176375875,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.849508399847224,
+          "masked_psnr_db": 20.168879769454993,
+          "latency_ms": {
+            "p50": 1810.5612033978105,
+            "p95": 1813.5818682145327,
+            "mean": 1810.9604757046327
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0007308579588360212,
+          "masked_mse": 0.009249925637656512,
+          "masked_mae": 0.05056440849633267,
+          "ssim": 0.9725600257515907,
+          "lpips_alex": 0.018640260977122125,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.361670193318616,
+          "masked_psnr_db": 20.338617586431567,
+          "latency_ms": {
+            "p50": 1305.8204767294228,
+            "p95": 1786.5140531212087,
+            "mean": 1362.2976257853832
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00045772316085882875,
+          "masked_mse": 0.006941965792066185,
+          "masked_mae": 0.053596469069210194,
+          "ssim": 0.9657536049683889,
+          "lpips_alex": 0.03645770389994141,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.39397111652453,
+          "masked_psnr_db": 21.585175307328143,
+          "latency_ms": {
+            "p50": 1817.2483001835644,
+            "p95": 1818.225906882435,
+            "mean": 1817.2833466669545
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 5.051083269188202e-05,
+          "masked_mse": 0.006115181626379733,
+          "masked_mae": 0.032963914937378526,
+          "ssim": 0.9983027949929237,
+          "lpips_alex": 0.0008855045867524799,
+          "outside_input_mae": 0.0,
+          "psnr_db": 42.96615471905219,
+          "masked_psnr_db": 22.135906395004543,
+          "latency_ms": {
+            "p50": 1810.2834834717214,
+            "p95": 1811.1787115689367,
+            "mean": 1810.1558186657105
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 1811.5318333730102,
+            "p95": 1812.483841041103,
+            "mean": 1811.3163171801716
+          }
+        }
+      }
+    },
+    "finetuned/i2sb-nfe8-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0006686930142691949,
+        "masked_mse": 0.010622313186331667,
+        "masked_mae": 0.05952042374701705,
+        "ssim": 0.9702683538198471,
+        "lpips_alex": 0.024359342805382767,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.74773213782585,
+        "masked_psnr_db": 19.737808980693472,
+        "latency_ms": {
+          "p50": 1814.6261852234602,
+          "p95": 1819.739378290251,
+          "mean": 1814.1999329818645
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0007546090747894141,
+          "masked_mse": 0.010583957118797116,
+          "masked_mae": 0.06198962341295555,
+          "ssim": 0.9634948782622814,
+          "lpips_alex": 0.03254336155805504,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.222779763583613,
+          "masked_psnr_db": 19.7535192837342,
+          "latency_ms": {
+            "p50": 1817.2079557552934,
+            "p95": 1820.8078121300787,
+            "mean": 1817.8425455989782
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0005827769537489758,
+          "masked_mse": 0.010660669253866217,
+          "masked_mae": 0.057051224081078544,
+          "ssim": 0.9770418293774128,
+          "lpips_alex": 0.016175324052710494,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.34497630988439,
+          "masked_psnr_db": 19.722155303809657,
+          "latency_ms": {
+            "p50": 1810.1965100504458,
+            "p95": 1812.7132977824658,
+            "mean": 1810.557320364751
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe1": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0007923605959653616,
+        "masked_mse": 0.01547002505715985,
+        "masked_mae": 0.0730723797120542,
+        "ssim": 0.9731166294465462,
+        "lpips_alex": 0.022006148266427772,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.010771300293946,
+        "masked_psnr_db": 18.105089828631765,
+        "latency_ms": {
+          "p50": 147.29075273498893,
+          "p95": 163.51058273576197,
+          "mean": 149.56550745086537
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.001300135260407842,
+          "masked_mse": 0.021265876392135397,
+          "masked_mae": 0.08971154301737745,
+          "ssim": 0.9667179187138876,
+          "lpips_alex": 0.028164104325696826,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.860114632370365,
+          "masked_psnr_db": 16.72316714787459,
+          "latency_ms": {
+            "p50": 147.20239071175456,
+            "p95": 149.8736336827278,
+            "mean": 147.5134992894406
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.001312889709851106,
+          "masked_mse": 0.021409390562136348,
+          "masked_mae": 0.09670210032102962,
+          "ssim": 0.958588811258475,
+          "lpips_alex": 0.030706424748738453,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.817717555669446,
+          "masked_psnr_db": 16.69395695118842,
+          "latency_ms": {
+            "p50": 141.1974634975195,
+            "p95": 193.89753844588995,
+            "mean": 152.3340540782859
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00045819202817180366,
+          "masked_mse": 0.006104953037114076,
+          "masked_mae": 0.05054136753703157,
+          "ssim": 0.9701730385422707,
+          "lpips_alex": 0.027012786207099754,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.38952471128974,
+          "masked_psnr_db": 22.143176725545874,
+          "latency_ms": {
+            "p50": 152.08842093124986,
+            "p95": 154.52707968652248,
+            "mean": 152.51563536003232
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 9.82253854306947e-05,
+          "masked_mse": 0.013099880237253577,
+          "masked_mae": 0.055334507972778134,
+          "ssim": 0.9969867492715517,
+          "lpips_alex": 0.0021412777841760544,
+          "outside_input_mae": 0.0,
+          "psnr_db": 40.07776258366547,
+          "masked_psnr_db": 18.82732674766958,
+          "latency_ms": {
+            "p50": 146.95183699950576,
+            "p95": 148.8717830274254,
+            "mean": 147.31965167447925
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 146.74847479909658,
+            "p95": 147.65177234075963,
+            "mean": 146.72388625331223
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe1-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0006811883580155609,
+        "masked_mse": 0.013414720280707115,
+        "masked_mae": 0.07388919568620622,
+        "ssim": 0.9689372172579169,
+        "lpips_alex": 0.025341249767734553,
+        "outside_input_mae": 0.0,
+        "psnr_db": 31.667327830418,
+        "masked_psnr_db": 18.72418378661957,
+        "latency_ms": {
+          "p50": 148.99564255028963,
+          "p95": 153.3582414034754,
+          "mean": 148.3941419282928
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.00043002645102774295,
+          "masked_mse": 0.0076009691647414,
+          "masked_mae": 0.05859615406370722,
+          "ssim": 0.9722162038087845,
+          "lpips_alex": 0.02360517244960647,
+          "outside_input_mae": 0.0,
+          "psnr_db": 33.66504830043479,
+          "masked_psnr_db": 21.191310292896816,
+          "latency_ms": {
+            "p50": 151.8434127792716,
+            "p95": 153.4695726353675,
+            "mean": 152.01112115755677
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0009323502650033788,
+          "masked_mse": 0.01922847139667283,
+          "masked_mae": 0.08918223730870523,
+          "ssim": 0.9656582307070494,
+          "lpips_alex": 0.027077327085862635,
+          "outside_input_mae": 0.0,
+          "psnr_db": 30.304209014005835,
+          "masked_psnr_db": 17.16055239442064,
+          "latency_ms": {
+            "p50": 144.31474404409528,
+            "p95": 147.03391292132437,
+            "mean": 144.77716269902885
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe16": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0013478202928072964,
+        "masked_mse": 0.025038819830039454,
+        "masked_mae": 0.10040480072590678,
+        "ssim": 0.9660916359474262,
+        "lpips_alex": 0.03349724596963218,
+        "outside_input_mae": 0.0,
+        "psnr_db": 28.703680091693276,
+        "masked_psnr_db": 16.01386144845807,
+        "latency_ms": {
+          "p50": 1130.2871056832373,
+          "p95": 1159.812694042921,
+          "mean": 1129.826989473292
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.002131653173516194,
+          "masked_mse": 0.03541040275013074,
+          "masked_mae": 0.1233333800919354,
+          "ssim": 0.9577544704079628,
+          "lpips_alex": 0.04113278611718366,
+          "outside_input_mae": 0.0,
+          "psnr_db": 26.712834549367365,
+          "masked_psnr_db": 14.508691336439037,
+          "latency_ms": {
+            "p50": 1107.8601800836623,
+            "p95": 1135.9398774337023,
+            "mean": 1109.0188366360962
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0024711939754951118,
+          "masked_mse": 0.034787633558153175,
+          "masked_mae": 0.13231333500395218,
+          "ssim": 0.9469044183691343,
+          "lpips_alex": 0.04985587063977922,
+          "outside_input_mae": 0.0,
+          "psnr_db": 26.070931634685103,
+          "masked_psnr_db": 14.58575113292968,
+          "latency_ms": {
+            "p50": 1128.4197508357465,
+            "p95": 1153.476979304105,
+            "mean": 1124.6185123066728
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006404251685504884,
+          "masked_mse": 0.009050158093790136,
+          "masked_mae": 0.06879584638712306,
+          "ssim": 0.9636740485827128,
+          "lpips_alex": 0.0387020063547728,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.93531608751789,
+          "masked_psnr_db": 20.43343834202423,
+          "latency_ms": {
+            "p50": 1137.0461857877672,
+            "p95": 1159.6495323814452,
+            "mean": 1138.6641759503011
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0001480088536673918,
+          "masked_mse": 0.020907084918083758,
+          "masked_mae": 0.07717664142061646,
+          "ssim": 0.9960336064298948,
+          "lpips_alex": 0.00429832076679304,
+          "outside_input_mae": 0.0,
+          "psnr_db": 38.29712304984187,
+          "masked_psnr_db": 16.797065167875935,
+          "latency_ms": {
+            "p50": 1139.7221432998776,
+            "p95": 1161.4286684896797,
+            "mean": 1141.055538202636
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 1137.049166020006,
+            "p95": 1175.8681722916663,
+            "mean": 1141.7287790682167
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe16-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0010337679826903923,
+        "masked_mse": 0.019442810888904205,
+        "masked_mae": 0.0948561989935115,
+        "ssim": 0.963185609318316,
+        "lpips_alex": 0.03729750867933035,
+        "outside_input_mae": 0.0,
+        "psnr_db": 29.855769226966835,
+        "masked_psnr_db": 17.112409479852275,
+        "latency_ms": {
+          "p50": 1102.8133532963693,
+          "p95": 1134.9165190942585,
+          "mean": 1105.7165818783687
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0006014633518987011,
+          "masked_mse": 0.01017295442034083,
+          "masked_mae": 0.0737889357842505,
+          "ssim": 0.9677750319242477,
+          "lpips_alex": 0.03401376061810879,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.20790829758969,
+          "masked_psnr_db": 19.925529013430857,
+          "latency_ms": {
+            "p50": 1108.2992698065937,
+            "p95": 1136.1636073328555,
+            "mean": 1112.1895940450486
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0014660726134820834,
+          "masked_mse": 0.02871266735746758,
+          "masked_mae": 0.1159234622027725,
+          "ssim": 0.9585961867123842,
+          "lpips_alex": 0.04058125674055191,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.33844518880703,
+          "masked_psnr_db": 15.419264604181503,
+          "latency_ms": {
+            "p50": 1096.8379764817655,
+            "p95": 1127.070814743638,
+            "mean": 1099.243569711689
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe2": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.00103994207432212,
+        "masked_mse": 0.020144197916617184,
+        "masked_mae": 0.08612527702644002,
+        "ssim": 0.9698060198376576,
+        "lpips_alex": 0.026561754916277398,
+        "outside_input_mae": 0.0,
+        "psnr_db": 29.82990850607834,
+        "masked_psnr_db": 16.95850020274712,
+        "latency_ms": {
+          "p50": 218.4713240712881,
+          "p95": 236.70296394266185,
+          "mean": 221.01205846950137
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0016592090660196845,
+          "masked_mse": 0.02788169200842579,
+          "masked_mae": 0.1036149679372708,
+          "ssim": 0.9629309996962547,
+          "lpips_alex": 0.03181403335959961,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.800988879369744,
+          "masked_psnr_db": 15.54680874489899,
+          "latency_ms": {
+            "p50": 216.17741975933313,
+            "p95": 221.19992128573358,
+            "mean": 216.67186679163328
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0018075732033082659,
+          "masked_mse": 0.027942774720334757,
+          "masked_mae": 0.11426742956973612,
+          "ssim": 0.9529627983768781,
+          "lpips_alex": 0.0383399329536284,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.42904105569213,
+          "masked_psnr_db": 15.537304705948632,
+          "latency_ms": {
+            "p50": 212.65264693647623,
+            "p95": 263.7497098185122,
+            "mean": 223.30281584678838
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0005696650594018138,
+          "masked_mse": 0.007737427029496757,
+          "masked_mae": 0.06133832813551029,
+          "ssim": 0.9667321393887202,
+          "lpips_alex": 0.03305868550281351,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.44380417324685,
+          "masked_psnr_db": 21.114034337180403,
+          "latency_ms": {
+            "p50": 226.369169075042,
+            "p95": 234.48997042141852,
+            "mean": 227.125478326343
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00012332096855871555,
+          "masked_mse": 0.017014897908211424,
+          "masked_mae": 0.06528038246324286,
+          "ssim": 0.9965981418887774,
+          "lpips_alex": 0.003034367849068076,
+          "outside_input_mae": 0.0,
+          "psnr_db": 39.08963072997964,
+          "masked_psnr_db": 17.69170652388533,
+          "latency_ms": {
+            "p50": 218.4713240712881,
+            "p95": 221.12392499111593,
+            "mean": 218.37457137492797
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 217.83108077943325,
+            "p95": 222.05406269058585,
+            "mean": 218.159061546127
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe2-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0008575310303484684,
+        "masked_mse": 0.016254244685114827,
+        "masked_mae": 0.08333983970806003,
+        "ssim": 0.9663848849013448,
+        "lpips_alex": 0.029818262744811364,
+        "outside_input_mae": 0.0,
+        "psnr_db": 30.667501557571644,
+        "masked_psnr_db": 17.89033206832768,
+        "latency_ms": {
+          "p50": 217.47174626216292,
+          "p95": 223.17536915652454,
+          "mean": 216.20348084252328
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0005393139581144624,
+          "masked_mse": 0.009121322991632042,
+          "masked_mae": 0.06788191525265574,
+          "ssim": 0.9701109230518341,
+          "lpips_alex": 0.028885731335321907,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.681583394862805,
+          "masked_psnr_db": 20.399421653673496,
+          "latency_ms": {
+            "p50": 220.1548796147108,
+            "p95": 223.5683286562562,
+            "mean": 220.5281519854907
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0011757481025824745,
+          "masked_mse": 0.023387166378597612,
+          "masked_mae": 0.09879776416346431,
+          "ssim": 0.9626588467508554,
+          "lpips_alex": 0.03075079415430082,
+          "outside_input_mae": 0.0,
+          "psnr_db": 29.296857134439932,
+          "masked_psnr_db": 16.310223947230416,
+          "latency_ms": {
+            "p50": 211.49232238531113,
+            "p95": 214.27155607379973,
+            "mean": 211.87880969955586
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe32": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0013835021091349968,
+        "masked_mse": 0.025570200958857942,
+        "masked_mae": 0.10222313965884193,
+        "ssim": 0.9655761998146772,
+        "lpips_alex": 0.03444592251556363,
+        "outside_input_mae": 0.0,
+        "psnr_db": 28.59020174444972,
+        "masked_psnr_db": 15.922658587949341,
+        "latency_ms": {
+          "p50": 2130.3117745555937,
+          "p95": 2191.3296771235764,
+          "mean": 2140.693274887141
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0021770345122907506,
+          "masked_mse": 0.03611189689642439,
+          "masked_mae": 0.12610425241291523,
+          "ssim": 0.9569843957821528,
+          "lpips_alex": 0.04251138466255119,
+          "outside_input_mae": 0.0,
+          "psnr_db": 26.621346860812647,
+          "masked_psnr_db": 14.423496982247169,
+          "latency_ms": {
+            "p50": 2121.7881250195205,
+            "p95": 2148.957338090986,
+            "mean": 2124.4783515576273
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.002553902632935016,
+          "masked_mse": 0.03580338794563431,
+          "masked_mae": 0.13474233200152716,
+          "ssim": 0.9462418829401334,
+          "lpips_alex": 0.05102826103757252,
+          "outside_input_mae": 0.0,
+          "psnr_db": 25.927956641536937,
+          "masked_psnr_db": 14.460758756891776,
+          "latency_ms": {
+            "p50": 2100.0151284970343,
+            "p95": 2134.565954376012,
+            "mean": 2105.689343142634
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006534622577495005,
+          "masked_mse": 0.009277874339507738,
+          "masked_mae": 0.06991800704660515,
+          "ssim": 0.963102621336778,
+          "lpips_alex": 0.03974306447586665,
+          "outside_input_mae": 0.0,
+          "psnr_db": 31.84779491058915,
+          "masked_psnr_db": 20.32551513906929,
+          "latency_ms": {
+            "p50": 2127.1781590767205,
+            "p95": 2183.9889934286475,
+            "mean": 2133.662414892266
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00014960903356472008,
+          "masked_mse": 0.02108764465386533,
+          "masked_mae": 0.07812796717432018,
+          "ssim": 0.9959758991996447,
+          "lpips_alex": 0.004500979886264152,
+          "outside_input_mae": 0.0,
+          "psnr_db": 38.25042182481832,
+          "masked_psnr_db": 16.75971925284382,
+          "latency_ms": {
+            "p50": 2175.935335457325,
+            "p95": 2200.6371330004185,
+            "mean": 2178.861446096562
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 2182.811440899968,
+            "p95": 2201.876639481634,
+            "mean": 2180.856362606088
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe32-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0010632733658724192,
+        "masked_mse": 0.020052173571457388,
+        "masked_mae": 0.09687988596851937,
+        "ssim": 0.9626122424378991,
+        "lpips_alex": 0.038819972392957425,
+        "outside_input_mae": 0.0,
+        "psnr_db": 29.733550647080314,
+        "masked_psnr_db": 16.978385447930798,
+        "latency_ms": {
+          "p50": 2141.8006233870983,
+          "p95": 2193.3311734348536,
+          "mean": 2139.263285411289
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0006132324538157263,
+          "masked_mse": 0.010437672575790202,
+          "masked_mae": 0.07497005764162168,
+          "ssim": 0.9672577474266291,
+          "lpips_alex": 0.03527353848039638,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.123748692447315,
+          "masked_psnr_db": 19.81396330852649,
+          "latency_ms": {
+            "p50": 2144.915687851608,
+            "p95": 2190.298826759681,
+            "mean": 2142.685239581624
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.001513314277929112,
+          "masked_mse": 0.029666674567124574,
+          "masked_mae": 0.11878971429541707,
+          "ssim": 0.9579667374491692,
+          "lpips_alex": 0.04236640630551847,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.20070870392739,
+          "masked_psnr_db": 15.27731132418857,
+          "latency_ms": {
+            "p50": 2138.681299984455,
+            "p95": 2198.2020262163132,
+            "mean": 2135.841331240954
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe4": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.0012384872366579813,
+        "masked_mse": 0.02367844565200509,
+        "masked_mae": 0.09436810609380093,
+        "ssim": 0.9678321704268456,
+        "lpips_alex": 0.0299320022872962,
+        "outside_input_mae": 0.0,
+        "psnr_db": 29.071084647160703,
+        "masked_psnr_db": 16.256468098424026,
+        "latency_ms": {
+          "p50": 339.96239118278027,
+          "p95": 359.2801648192107,
+          "mean": 342.2778659948596
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.001993755244257045,
+          "masked_mse": 0.03366087266476825,
+          "masked_mae": 0.11469079507514834,
+          "ssim": 0.9603399659196535,
+          "lpips_alex": 0.036245292091431715,
+          "outside_input_mae": 0.0,
+          "psnr_db": 27.003281572544676,
+          "masked_psnr_db": 14.728746290440744,
+          "latency_ms": {
+            "p50": 339.0824841335416,
+            "p95": 344.02290317229927,
+            "mean": 340.34014706655097
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0022074232403023566,
+          "masked_mse": 0.032442667424523584,
+          "masked_mae": 0.12493052558662991,
+          "ssim": 0.9496818333864212,
+          "lpips_alex": 0.04439856226963457,
+          "outside_input_mae": 0.0,
+          "psnr_db": 26.561143894005504,
+          "masked_psnr_db": 14.888834454557461,
+          "latency_ms": {
+            "p50": 334.86736519262195,
+            "p95": 382.69670992158353,
+            "mean": 344.5507987247159
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0006115728777634407,
+          "masked_mse": 0.008584450032988874,
+          "masked_mae": 0.06573991943150759,
+          "ssim": 0.9649839326739311,
+          "lpips_alex": 0.03557473034015857,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.13551783068189,
+          "masked_psnr_db": 20.662875229013107,
+          "latency_ms": {
+            "p50": 345.42453242465854,
+            "p95": 350.30644247308373,
+            "mean": 345.1918258409326
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.0001411975843090829,
+          "masked_mse": 0.020025792485739657,
+          "masked_mae": 0.07211118428191791,
+          "ssim": 0.9963229497273763,
+          "lpips_alex": 0.003509424447959949,
+          "outside_input_mae": 0.0,
+          "psnr_db": 38.50172733384851,
+          "masked_psnr_db": 16.98410288458525,
+          "latency_ms": {
+            "p50": 339.7879581898451,
+            "p95": 346.6665426734835,
+            "mean": 340.8440730612104
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 338.01402198150754,
+            "p95": 342.0206590555608,
+            "mean": 338.6471045669168
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe4-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0009935259303688326,
+        "masked_mse": 0.01850769106977168,
+        "masked_mae": 0.08984439162304625,
+        "ssim": 0.9645272260531783,
+        "lpips_alex": 0.03350717312605411,
+        "outside_input_mae": 0.0,
+        "psnr_db": 30.028207936078765,
+        "masked_psnr_db": 17.326477583515874,
+        "latency_ms": {
+          "p50": 345.82091541960835,
+          "p95": 352.2840762976557,
+          "mean": 345.15928220935166
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0005962493518438805,
+          "masked_mse": 0.009982431098251254,
+          "masked_mae": 0.07190268475096673,
+          "ssim": 0.9687399119138718,
+          "lpips_alex": 0.031404325643961783,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.245720800537654,
+          "masked_psnr_db": 20.00763678754716,
+          "latency_ms": {
+            "p50": 348.7081192433834,
+            "p95": 352.44918637908995,
+            "mean": 348.69136911584064
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0013908025088937848,
+          "masked_mse": 0.027032951041292108,
+          "masked_mae": 0.10778609849512577,
+          "ssim": 0.9603145401924849,
+          "lpips_alex": 0.03561002060814644,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.567345345564064,
+          "masked_psnr_db": 15.681065421298847,
+          "latency_ms": {
+            "p50": 341.357187833637,
+            "p95": 347.1739878412336,
+            "mean": 341.6271953028627
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe8": {
+      "all": {
+        "count": 108,
+        "paired": 96,
+        "mse": 0.001294328746545818,
+        "masked_mse": 0.02423812915723526,
+        "masked_mae": 0.09769473219542608,
+        "ssim": 0.9667916682859262,
+        "lpips_alex": 0.03199932116406975,
+        "outside_input_mae": 0.0,
+        "psnr_db": 28.8795540320532,
+        "masked_psnr_db": 16.15500904639625,
+        "latency_ms": {
+          "p50": 601.1517336592078,
+          "p95": 628.102107392624,
+          "mean": 602.8322329468749
+        }
+      },
+      "by_dataset": {
+        "otr/OTR_hard": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.002059352232815096,
+          "masked_mse": 0.034360942450196795,
+          "masked_mae": 0.1196427399603029,
+          "ssim": 0.9587011163433393,
+          "lpips_alex": 0.03917039379787942,
+          "outside_input_mae": 0.0,
+          "psnr_db": 26.862693650454368,
+          "masked_psnr_db": 14.639349328702846,
+          "latency_ms": {
+            "p50": 599.5564516633749,
+            "p95": 604.2898476589471,
+            "mean": 599.7175322457527
+          }
+        },
+        "otr/OTR_easy": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.002344948469110856,
+          "masked_mse": 0.03305429084866773,
+          "masked_mae": 0.12807039186979333,
+          "ssim": 0.9480107178290685,
+          "lpips_alex": 0.04755286609967394,
+          "outside_input_mae": 0.0,
+          "psnr_db": 26.29866696585017,
+          "masked_psnr_db": 14.807721558170128,
+          "latency_ms": {
+            "p50": 593.4553267434239,
+            "p95": 642.8723460063338,
+            "mean": 602.3242356410871
+          }
+        },
+        "clwd/test": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.000626841149255597,
+          "masked_mse": 0.008852695037300387,
+          "masked_mae": 0.06738229235634208,
+          "ssim": 0.9643492102622986,
+          "lpips_alex": 0.037296906171832234,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.02842501820461,
+          "masked_psnr_db": 20.529244963472873,
+          "latency_ms": {
+            "p50": 606.283585075289,
+            "p95": 628.6876463796943,
+            "mean": 610.6966991986459
+          }
+        },
+        "abo-ru/synthetic": {
+          "count": 24,
+          "paired": 24,
+          "mse": 0.00014617313500172222,
+          "masked_mse": 0.020684588292776123,
+          "masked_mae": 0.07568350459526603,
+          "ssim": 0.9961056287089983,
+          "lpips_alex": 0.003977118586893387,
+          "outside_input_mae": 0.0,
+          "psnr_db": 38.35132438545085,
+          "masked_psnr_db": 16.843531189045542,
+          "latency_ms": {
+            "p50": 599.5936207473278,
+            "p95": 607.5660704635084,
+            "mean": 599.6924691135064
+          }
+        },
+        "pita/test": {
+          "count": 12,
+          "paired": 0,
+          "mse": null,
+          "masked_mse": null,
+          "masked_mae": null,
+          "ssim": null,
+          "lpips_alex": null,
+          "outside_input_mae": 0.0,
+          "psnr_db": null,
+          "masked_psnr_db": null,
+          "latency_ms": {
+            "p50": 598.6745334230363,
+            "p95": 606.4376051537693,
+            "mean": 600.6282241238902
+          }
+        }
+      }
+    },
+    "finetuned/lbm-nfe8-validation": {
+      "all": {
+        "count": 64,
+        "paired": 64,
+        "mse": 0.0010059983827375163,
+        "masked_mse": 0.018912223487859592,
+        "masked_mae": 0.09250930009875447,
+        "ssim": 0.9638556493446231,
+        "lpips_alex": 0.03533975363097852,
+        "outside_input_mae": 0.0,
+        "psnr_db": 29.974027174597502,
+        "masked_psnr_db": 17.232574086620627,
+        "latency_ms": {
+          "p50": 613.2000247016549,
+          "p95": 635.7796990312636,
+          "mean": 616.1809605837334
+        }
+      },
+      "by_dataset": {
+        "clwd/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0005951895011548913,
+          "masked_mse": 0.010044626389571931,
+          "masked_mae": 0.07277843647170812,
+          "ssim": 0.9683395735919476,
+          "lpips_alex": 0.032646829800796695,
+          "outside_input_mae": 0.0,
+          "psnr_db": 32.253447381320555,
+          "masked_psnr_db": 19.980662122223357,
+          "latency_ms": {
+            "p50": 618.5018182732165,
+            "p95": 640.5966681428254,
+            "mean": 619.8976287560072
+          }
+        },
+        "otr/train": {
+          "count": 32,
+          "paired": 32,
+          "mse": 0.0014168072643201413,
+          "masked_mse": 0.027779820586147252,
+          "masked_mae": 0.11224016372580081,
+          "ssim": 0.9593717250972986,
+          "lpips_alex": 0.03803267746116035,
+          "outside_input_mae": 0.0,
+          "psnr_db": 28.48689225077394,
+          "masked_psnr_db": 15.562705634471376,
+          "latency_ms": {
+            "p50": 610.6128082610667,
+            "p95": 634.7457456868142,
+            "mean": 612.4642924114596
+          }
+        }
+      }
+    }
+  },
+  "training_costs": {
+    "lbm": {
+      "trainable_parameters": 2426231044,
+      "wall_seconds_last_session": 3550.1261792629957,
+      "selected_checkpoint_step": 1000,
+      "updates": 1000,
+      "effective_batch": 8,
+      "sample_presentations": 8000,
+      "train_update_seconds": 3144.5353276478127,
+      "training_peak_allocated_gb": 56.60850944,
+      "adaptation": "full denoiser",
+      "learning_rate": 1e-05
+    },
+    "i2sb": {
+      "trainable_parameters": 552807171,
+      "wall_seconds_last_session": 4362.481059822254,
+      "selected_checkpoint_step": 1000,
+      "updates": 1000,
+      "effective_batch": 8,
+      "sample_presentations": 8000,
+      "train_update_seconds": 4035.186835307628,
+      "training_peak_allocated_gb": 38.383607808,
+      "adaptation": "full denoiser",
+      "learning_rate": 1e-05
+    }
+  },
+  "validation_psnr_latency_frontier": [
+    {
+      "stage": "finetuned",
+      "method": "i2sb",
+      "nfe": 1,
+      "key": "finetuned/i2sb-nfe1-validation",
+      "masked_psnr_db": 21.361525710684717,
+      "masked_mae": 0.051025576307438314,
+      "lpips": 0.029782007667563448,
+      "ssim": 0.9744768710806966,
+      "p50_ms": 235.57445826008916,
+      "p95_ms": 237.53035585395992,
+      "count": 64,
+      "paired": 64
+    },
+    {
+      "stage": "finetuned",
+      "method": "lbm",
+      "nfe": 1,
+      "key": "finetuned/lbm-nfe1-validation",
+      "masked_psnr_db": 18.72418378661957,
+      "masked_mae": 0.07388919568620622,
+      "lpips": 0.025341249767734553,
+      "ssim": 0.9689372172579169,
+      "p50_ms": 148.99564255028963,
+      "p95_ms": 153.3582414034754,
+      "count": 64,
+      "paired": 64
+    }
+  ],
+  "selection": "No single winner without a latency limit; inspect validation frontier and LPIPS",
+  "limitations": [
+    "108-image reconstructed pilot: 96 paired examples, 12 PITA without clean targets",
+    "ABO-RU reconstruction has small differences from historical input metrics; all current methods use the identical new copy",
+    "LBM published initialization is relighting, not a released watermark/inpainting checkpoint",
+    "I2SB ready inpainting checkpoint uses OT-ODE and was pretrained at 256; all current inference/fine-tuning is at 512",
+    "FLUX is deferred and not included in this before/after comparison",
+    "One training seed; bootstrap CIs cover test-image sampling only",
+    "Only 1000 updates; convergence and generalization are not established",
+    "Spatial ablations are deferred; this comparison does not establish their benefit"
+  ]
+}

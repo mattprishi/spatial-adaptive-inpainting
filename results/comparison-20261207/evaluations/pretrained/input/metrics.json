@@ -1,0 +1,76 @@
+{
+  "all": {
+    "count": 108,
+    "paired": 96,
+    "mse": 0.006362071471841831,
+    "masked_mse": 0.11554871883940147,
+    "masked_mae": 0.23815285947542483,
+    "ssim": 0.9507657879342636,
+    "lpips_alex": 0.07580397096580782,
+    "outside_input_mae": 0.0,
+    "psnr_db": 21.964014563144513,
+    "masked_psnr_db": 9.372348654515351
+  },
+  "by_dataset": {
+    "otr/OTR_hard": {
+      "count": 24,
+      "paired": 24,
+      "mse": 0.011357376137311803,
+      "masked_mse": 0.20048003628229102,
+      "masked_mae": 0.3435242852816979,
+      "ssim": 0.9337603747844696,
+      "lpips_alex": 0.09613309346605092,
+      "outside_input_mae": 0.0,
+      "psnr_db": 19.44721990870398,
+      "masked_psnr_db": 6.979288677525721
+    },
+    "otr/OTR_easy": {
+      "count": 24,
+      "paired": 24,
+      "mse": 0.011424184789840789,
+      "masked_mse": 0.1456169804247717,
+      "masked_mae": 0.2927827105546991,
+      "ssim": 0.9301242704192797,
+      "lpips_alex": 0.09773326870830108,
+      "outside_input_mae": 0.0,
+      "psnr_db": 19.421747806590158,
+      "masked_psnr_db": 8.36787978904913
+    },
+    "clwd/test": {
+      "count": 24,
+      "paired": 24,
+      "mse": 0.002076489297602772,
+      "masked_mse": 0.03365970286540687,
+      "masked_mae": 0.1408579678585132,
+      "ssim": 0.9460329910119375,
+      "lpips_alex": 0.09203688802275185,
+      "outside_input_mae": 0.0,
+      "psnr_db": 26.8267030293794,
+      "masked_psnr_db": 14.72889722123824
+    },
+    "abo-ru/synthetic": {
+      "count": 24,
+      "paired": 24,
+      "mse": 0.0005902356626119598,
+      "masked_mse": 0.08243815578513629,
+      "masked_mae": 0.17544647420678908,
+      "ssim": 0.9931455155213674,
+      "lpips_alex": 0.017312633666127415,
+      "outside_input_mae": 0.0,
+      "psnr_db": 32.289745535489146,
+      "masked_psnr_db": 10.838717323379663
+    },
+    "pita/test": {
+      "count": 12,
+      "paired": 0,
+      "mse": null,
+      "masked_mse": null,
+      "masked_mae": null,
+      "ssim": null,
+      "lpips_alex": null,
+      "outside_input_mae": 0.0,
+      "psnr_db": null,
+      "masked_psnr_db": null
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "lbm": {
+    "source_path": "weights/lbm-relighting/model.safetensors",
+    "source_sha256": "3862fe208cabd245b0f9212f7451d80723a5a9e4978a0af728f8b033cba7397a",
+    "wrapped_checkpoint": "weights/ready-wrapped/lbm.pt",
+    "config": {
+      "method": "lbm",
+      "size": 512,
+      "seed": 42,
+      "amp": true,
+      "noise_mode": "global",
+      "sigma": 0.005,
+      "pixel_weight": 0.0,
+      "pretrained_task": "relighting; out-of-task transfer for watermark removal",
+      "pretrained_revision": "9bd5091f1768acac248528738c11c064cdc83b9c"
+    }
+  },
+  "i2sb": {
+    "source_path": "weights/i2sb-ready/latest.pt",
+    "source_sha256": "896093e78af93ed13e1872865caf1ffa1faf6ee8e36f2f60a41476a863840dc7",
+    "wrapped_checkpoint": "weights/ready-wrapped/i2sb.pt",
+    "config": {
+      "method": "i2sb",
+      "size": 512,
+      "seed": 42,
+      "amp": false,
+      "noise_mode": "global",
+      "sigma": 0.005,
+      "pixel_weight": 0.0,
+      "beta_max": 1.0,
+      "ot_ode": true,
+      "inpaint_boundary": true,
+      "clip_denoise": false,
+      "pretrained_task": "inpaint-freeform1020",
+      "pretrained_resolution": 256
+    }
+  }
+}
