@@ -3,7 +3,6 @@
   "size": 512,
   "seed": 42,
   "amp": false,
-  "noise_mode": "global",
   "sigma": 0.005,
   "pixel_weight": 0.0,
   "beta_max": 1.0,

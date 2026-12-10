@@ -7,7 +7,9 @@ recorded. Test images are never used to fit or select a model.
 import argparse
 import hashlib
 import json
+import os
 import random
+import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from io import BytesIO
@@ -15,7 +17,8 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from PIL import Image, ImageChops
-from data.prepare import hf_rows, read_image
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from data.prepare import read_image
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'data/prepared/phase2'
@@ -162,7 +165,11 @@ def write_splits(rows, name):
                'clwd_sampling':'20% by stable source-ID hash', 'otr_sampling':'first 10500 nonempty train pairs'}
     for split, samples in [('train',train),('val',val),('test',tests)]:
         file = OUT/f'{name}-{split}.jsonl'
-        data = ''.join(json.dumps(dict(r,split=split))+'\n' for r in samples)
+        portable=[dict(row,split=split,**{key:os.path.relpath(row[key],OUT) for key in ['input','target','mask','alpha'] if row.get(key)}) for row in samples]
+        data = ''.join(json.dumps(row)+'\n' for row in portable)
+        if name=='mixed' and split in ['train','val']:
+            from src.bridges.artifacts import verify_split
+            verify_split(samples,split)
         file.write_text(data)
         summary[split] = {'count':len(samples), 'sha256':hashlib.sha256(data.encode()).hexdigest(),
                           'by_dataset':dict(Counter(r['dataset'] for r in samples))}

@@ -16,8 +16,9 @@ from data.prepare_training import image_hash
 
 def main():
     old=json.loads((ROOT/'results/baselines.json').read_text())
-    folder=ROOT/'data/prepared/pilot-restored'; folder.mkdir(exist_ok=True)
-    py=str(ROOT/'.venv/bin/python')
+    folder=ROOT/'data/prepared/pilot-restored'; folder.mkdir(parents=True,exist_ok=True)
+    py=sys.executable
+    (ROOT/'logs').mkdir(exist_ok=True)
     font=ROOT/'.cache/pilot-font/DejaVuSans.ttf'
     assert hashlib.sha256(font.read_bytes()).hexdigest()==old['data_versions']['abo_font_ttf_sha256']
     jobs=[('otr-hard-24',['otr','--viewer','--split','OTR_hard','--limit','24'],False),
@@ -67,6 +68,10 @@ def main():
                 with Image.open(row['target']) as im: row['target_sha256']=image_hash(im)
             combined.append(row)
         audit['source_identity'][name]=len(rows)
+    reference=json.loads((ROOT/'results/comparison-20261207/experiment.json').read_text())['provenance']['pilot-audit']['files']
+    if audit['files']!=reference:
+        changed=[key for key in set(audit['files'])|set(reference) if audit['files'].get(key)!=reference.get(key)]
+        raise ValueError(f'Reconstructed test files differ from recorded comparison: {changed[:10]}')
     historical_order=[r['id'] for r in old['runs']['lama']['timings']]
     assert [r['id'] for r in combined]==historical_order
     assert len(combined)==108
@@ -74,6 +79,11 @@ def main():
     validation=[json.loads(line) for line in (ROOT/'data/prepared/phase2/mixed-val.jsonl').read_text().splitlines()]
     test_hashes={r['target_sha256'] for r in combined if r.get('target_sha256')}
     assert not test_hashes & {r['target_sha256'] for r in training+validation}, 'Legacy target overlaps training/validation'
+    from src.bridges.artifacts import verify_split
+    verify_split(combined,'test')
+    for row in combined:
+        for key in ['input','target','mask','alpha']:
+            if row.get(key): row[key]=os.path.relpath(row[key],folder)
     manifest=folder/'benchmark.jsonl'; manifest.write_text(''.join(json.dumps(r)+'\n' for r in combined))
     audit['sha256']['manifest']=hashlib.sha256(manifest.read_bytes()).hexdigest()
     audit['historical_pixel_identity']='Historical PNG hashes unavailable; source IDs and recipes checked, input-metric verification recorded separately.'

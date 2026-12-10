@@ -12,8 +12,7 @@ def sdxl():
     repo = 'stabilityai/stable-diffusion-xl-base-1.0'
     revision = '462165984030d82259a11f4367a4eed129e94a7b'
     path = snapshot_download(repo, revision=revision, local_dir=str(ROOT / 'weights/sdxl'),
-        allow_patterns=['unet/config.json', 'unet/diffusion_pytorch_model.safetensors',
-                        'vae/config.json', 'vae/diffusion_pytorch_model.safetensors',
+        allow_patterns=['vae/config.json', 'vae/diffusion_pytorch_model.safetensors',
                         'scheduler/scheduler_config.json', 'model_index.json'], max_workers=2)
     return {'repo': repo, 'revision': revision, 'path': path}
 
@@ -37,12 +36,18 @@ def clwd():
 
 if __name__ == '__main__':
     output = ROOT / 'results/assets.json'
+    output.parent.mkdir(exist_ok=True)
+    failures=[]
     result = json.loads(output.read_text()) if output.exists() else {}
     with ThreadPoolExecutor(max_workers=3) as pool:
         futures = {pool.submit(fn): name for name, fn in [('sdxl', sdxl), ('adm', adm), ('clwd', clwd)]}
         for f in as_completed(futures):
             name = futures[f]
             try: result[name] = f.result()
-            except Exception as e: result[name] = {'error': str(e)}
+            except Exception as e:
+                result[name] = {'error': str(e)}
+                failures.append(name)
             output.write_text(json.dumps(result, indent=2)+'\n')
             print(name, result[name], flush=True)
+
+    if failures: raise RuntimeError(f"Downloads failed: {failures}")

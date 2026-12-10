@@ -1,0 +1,38 @@
+{
+  "models": [
+    "lbm",
+    "i2sb"
+  ],
+  "steps": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "size": 512,
+  "seed": 42,
+  "warmup": 1,
+  "seed_mode": "fixed",
+  "warmup_mode": "first-image",
+  "train_manifest": "data/prepared/phase2/mixed-train.jsonl",
+  "val_manifest": "data/prepared/phase2/mixed-val.jsonl",
+  "test_manifest": "data/prepared/pilot-restored/benchmark.jsonl",
+  "baseline_assets": "results/baseline-assets.json",
+  "training_configs": {
+    "lbm": "configs/short/lbm.json",
+    "i2sb": "configs/short/i2sb.json"
+  },
+  "ready_checkpoints": {
+    "lbm": "weights/ready-wrapped/lbm.pt",
+    "i2sb": "weights/ready-wrapped/i2sb.pt"
+  },
+  "baselines": [
+    "input",
+    "lama",
+    "sdxl-inpaint",
+    "sdxl-turbo",
+    "brushnet"
+  ]
+}

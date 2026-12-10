@@ -3,7 +3,6 @@
   "size": 512,
   "seed": 42,
   "amp": true,
-  "noise_mode": "global",
   "sigma": 0.005,
   "pixel_weight": 10.0,
   "pretrained_task": "relighting; out-of-task transfer for watermark removal",
