@@ -2,9 +2,9 @@ import json
 from pathlib import Path
 
 import pytest
-from src.bridges.artifacts import ROOT, completed_run, evaluation_identity, verify_split
-from src.bridges.report import read_experiment, aggregate
-from src.bridges.run import commands
+from src.sota.artifacts import ROOT, completed_run, evaluation_identity, verify_split
+from src.sota.report import read_experiment, aggregate
+from src.sota.run import commands
 
 
 def test_frozen_split_detects_order_or_hash_changes(tmp_path):
@@ -45,7 +45,7 @@ def test_reuse_detects_checkpoint_settings_and_image_changes(tmp_path):
 
 
 def test_snapshot_has_complete_symmetric_curves_and_original_measurements():
-    metadata, groups = read_experiment(ROOT/'results/comparison-20261207')
+    metadata, groups = read_experiment(ROOT/'results/sota/sota_comparison')
     assert len(groups) == 53
     assert sum(map(len,groups.values())) == 4668
     for stage in ['pretrained','finetuned']:
@@ -60,7 +60,14 @@ def test_snapshot_has_complete_symmetric_curves_and_original_measurements():
 
 
 def test_single_runner_plans_all_53_evaluations_and_two_trainings(tmp_path):
-    config = json.loads((ROOT/'configs/bridge-comparison.json').read_text())
+    config = json.loads((ROOT/'configs/sota/comparison.json').read_text())
     assert len(list(commands(config,tmp_path,'pretrained'))) == 29
     assert len(list(commands(config,tmp_path,'train'))) == 2
     assert len(list(commands(config,tmp_path,'finetuned'))) == 24
+    for path in config['training_configs'].values():
+        assert (ROOT/path).is_file()
+    for stage in ['pretrained','train','finetuned']:
+        for _, command in commands(config,tmp_path,stage):
+            assert command[2].startswith('src.sota.')
+    from data.sota.prepare_training import ROOT as preparation_root
+    assert preparation_root == ROOT

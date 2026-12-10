@@ -3,13 +3,14 @@ import hashlib,json,pickle,sys
 from pathlib import Path
 import torch
 from safetensors.torch import load_file
-ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
-from src.bridges.models import build_model
+ROOT=Path(__file__).resolve().parents[2]; sys.path.insert(0,str(ROOT))
+from src.sota.models import build_model
 
 def main():
     out=ROOT/'weights/ready-wrapped'; out.mkdir(exist_ok=True)
     report={}
-    historical=json.loads((ROOT/'results/comparison-20261207/experiment.json').read_text())['provenance']['ready-sota-provenance']
+    (ROOT/'results/sota/preparation').mkdir(parents=True,exist_ok=True)
+    historical=json.loads((ROOT/'results/sota/sota_comparison/experiment.json').read_text())['provenance']['ready-sota-provenance']
     for name in ['lbm','i2sb']:
         output=out/f'{name}.pt'
         cfg=dict(method=name,size=512,seed=42,amp=name!='i2sb',sigma=.005,pixel_weight=0.)
@@ -55,6 +56,6 @@ def main():
         with source.open('rb') as f: source_hash=hashlib.file_digest(f,'sha256').hexdigest()
         report[name]={'source_path':str(source),'source_sha256':source_hash,'wrapped_checkpoint':str(output),'config':cfg}
         print('READY_WRAPPED',name,flush=True)
-    (ROOT/'results/ready-sota-provenance.json').write_text(json.dumps(report,indent=2)+'\n')
+    (ROOT/'results/sota/preparation/ready-sota-provenance.json').write_text(json.dumps(report,indent=2)+'\n')
 
 if __name__=='__main__': main()

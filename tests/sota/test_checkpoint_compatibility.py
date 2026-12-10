@@ -3,7 +3,7 @@ import ast
 from pathlib import Path
 
 import pytest
-from src.bridges.artifacts import ROOT
+from src.sota.artifacts import ROOT
 
 
 def test_lbm_constructor_matches_upstream_and_checkpoint_shapes():
@@ -24,7 +24,7 @@ def test_lbm_constructor_matches_upstream_and_checkpoint_shapes():
         variables = {'unet_input_channels':4,'vae_num_channels':4}
         return {arg.arg:(variables[arg.value.id] if isinstance(arg.value,ast.Name)
                         else ast.literal_eval(arg.value)) for arg in call.keywords}
-    settings = kwargs(ROOT/'src/bridges/lbm_factory.py')
+    settings = kwargs(ROOT/'src/sota/lbm_factory.py')
     assert settings == kwargs(upstream)
     with torch.device('meta'):
         model = DiffusersUNet2DCondWrapper(**settings)

@@ -19,10 +19,10 @@
   "train_manifest": "data/prepared/phase2/mixed-train.jsonl",
   "val_manifest": "data/prepared/phase2/mixed-val.jsonl",
   "test_manifest": "data/prepared/pilot-restored/benchmark.jsonl",
-  "baseline_assets": "results/baseline-assets.json",
+  "baseline_assets": "results/sota/preparation/baseline-assets.json",
   "training_configs": {
-    "lbm": "configs/short/lbm.json",
-    "i2sb": "configs/short/i2sb.json"
+    "lbm": "configs/sota/short/lbm.json",
+    "i2sb": "configs/sota/short/i2sb.json"
   },
   "ready_checkpoints": {
     "lbm": "weights/ready-wrapped/lbm.pt",

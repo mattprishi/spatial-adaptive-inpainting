@@ -17,10 +17,10 @@ from pathlib import Path
 from types import SimpleNamespace
 
 from PIL import Image, ImageChops
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 from data.prepare import read_image
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'data/prepared/phase2'
 
 def image_hash(im):
@@ -168,7 +168,7 @@ def write_splits(rows, name):
         portable=[dict(row,split=split,**{key:os.path.relpath(row[key],OUT) for key in ['input','target','mask','alpha'] if row.get(key)}) for row in samples]
         data = ''.join(json.dumps(row)+'\n' for row in portable)
         if name=='mixed' and split in ['train','val']:
-            from src.bridges.artifacts import verify_split
+            from src.sota.artifacts import verify_split
             verify_split(samples,split)
         file.write_text(data)
         summary[split] = {'count':len(samples), 'sha256':hashlib.sha256(data.encode()).hexdigest(),

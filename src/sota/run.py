@@ -19,14 +19,14 @@ def commands(config, output, stage):
     if stage == 'train':
         for model in config['models']:
             folder = output/'training'/model
-            command = [sys.executable, '-m', 'src.bridges.train', '--config', config['training_configs'][model], '--output', str(folder)]
+            command = [sys.executable, '-m', 'src.sota.train', '--config', config['training_configs'][model], '--output', str(folder)]
             if (folder/'latest.pt').exists():
                 command.append('--resume')
             yield model, command
         return
     if stage == 'pretrained':
         for model in config['baselines']:
-            yield model, [sys.executable, '-m', 'src.bridges.evaluate', '--method', model,
+            yield model, [sys.executable, '-m', 'src.sota.evaluate', '--method', model,
                           '--baseline-assets', config['baseline_assets'], '--manifest', config['test_manifest'],
                           '--output', str(output/stage/model), *common]
     for model in config['models']:
@@ -36,7 +36,7 @@ def commands(config, output, stage):
             for split in ['test', 'validation']:
                 name = f'{model}-nfe{steps}' + ('-validation' if split == 'validation' else '')
                 manifest = config['test_manifest'] if split == 'test' else str(output/'validation.jsonl')
-                yield model, [sys.executable, '-m', 'src.bridges.evaluate', '--method', 'sota',
+                yield model, [sys.executable, '-m', 'src.sota.evaluate', '--method', 'sota',
                               '--checkpoint', checkpoint, '--steps', str(steps), '--manifest', manifest,
                               '--output', str(output/stage/name), *common]
 
@@ -52,7 +52,7 @@ def check_idle():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--config', type=Path, default=Path('configs/bridge-comparison.json'))
+    parser.add_argument('--config', type=Path, default=Path('configs/sota/comparison.json'))
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--stage', choices=['pretrained', 'train', 'finetuned', 'all'], default='all')
     parser.add_argument('--gpu', default='0')

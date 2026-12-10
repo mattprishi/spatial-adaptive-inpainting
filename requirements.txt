@@ -1,5 +1,5 @@
 -r requirements-report.txt
-# CUDA wheels are installed by scripts/bootstrap.sh from the cu126 index.
+# CUDA wheels are installed by scripts/sota/bootstrap.sh from the cu126 index.
 torch==2.8.0
 torchvision==0.23.0
 scikit-image==0.26.0

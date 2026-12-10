@@ -7,12 +7,12 @@ from pathlib import Path
 import subprocess
 import sys
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 os.chdir(ROOT)
 sys.path.insert(0,str(ROOT))
 from PIL import Image
 from data.prepare import read_image
-from data.prepare_training import image_hash
+from data.sota.prepare_training import image_hash
 
 def main():
     old=json.loads((ROOT/'results/baselines.json').read_text())
@@ -68,7 +68,7 @@ def main():
                 with Image.open(row['target']) as im: row['target_sha256']=image_hash(im)
             combined.append(row)
         audit['source_identity'][name]=len(rows)
-    reference=json.loads((ROOT/'results/comparison-20261207/experiment.json').read_text())['provenance']['pilot-audit']['files']
+    reference=json.loads((ROOT/'results/sota/sota_comparison/experiment.json').read_text())['provenance']['pilot-audit']['files']
     if audit['files']!=reference:
         changed=[key for key in set(audit['files'])|set(reference) if audit['files'].get(key)!=reference.get(key)]
         raise ValueError(f'Reconstructed test files differ from recorded comparison: {changed[:10]}')
@@ -79,7 +79,7 @@ def main():
     validation=[json.loads(line) for line in (ROOT/'data/prepared/phase2/mixed-val.jsonl').read_text().splitlines()]
     test_hashes={r['target_sha256'] for r in combined if r.get('target_sha256')}
     assert not test_hashes & {r['target_sha256'] for r in training+validation}, 'Legacy target overlaps training/validation'
-    from src.bridges.artifacts import verify_split
+    from src.sota.artifacts import verify_split
     verify_split(combined,'test')
     for row in combined:
         for key in ['input','target','mask','alpha']:

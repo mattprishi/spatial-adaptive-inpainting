@@ -85,7 +85,7 @@ def main():
         cfg[key+'_sha256']=hashlib.sha256(Path(cfg[key]).read_bytes()).hexdigest()
     code_root=Path(__file__).resolve().parents[2]
     cfg['code_sha256']={name:hashlib.sha256((code_root/name).read_bytes()).hexdigest()
-                        for name in sorted(str(p.relative_to(code_root)) for p in (code_root/'src/bridges').glob('*.py'))}
+                        for name in sorted(str(p.relative_to(code_root)) for p in (code_root/'src/sota').glob('*.py'))}
     cfg['upstream_commits']={'LBM':'cafebc46a9ac16dcc61691d289cc4676b5c75380',
                              'I2SB':'1ffdfaaf05495ef883ece2c1fe991b3049f814cc'}
     if args.resume:

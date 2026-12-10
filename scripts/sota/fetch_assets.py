@@ -6,7 +6,7 @@ import subprocess
 import urllib.request
 from huggingface_hub import snapshot_download
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 def sdxl():
     repo = 'stabilityai/stable-diffusion-xl-base-1.0'
@@ -35,8 +35,8 @@ def clwd():
     return {'gdrive_id': '17y1gkUhIV6rZJg1gMG-gzVMnH27fm4Ij', 'bytes': p.stat().st_size}
 
 if __name__ == '__main__':
-    output = ROOT / 'results/assets.json'
-    output.parent.mkdir(exist_ok=True)
+    output = ROOT / 'results/sota/preparation/assets.json'
+    output.parent.mkdir(parents=True,exist_ok=True)
     failures=[]
     result = json.loads(output.read_text()) if output.exists() else {}
     with ThreadPoolExecutor(max_workers=3) as pool:

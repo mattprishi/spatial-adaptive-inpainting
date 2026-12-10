@@ -17,4 +17,5 @@ logs/
 .venv-download/
 
 .venv-report/
-results/repeat/
+results/sota/repeat/
+results/sota/preparation/

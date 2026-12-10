@@ -6,11 +6,12 @@ import shutil
 import urllib.request
 from huggingface_hub import snapshot_download
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 
 def main():
     destination=ROOT/'weights/baselines'; destination.mkdir(exist_ok=True)
-    manifest=ROOT/'results/baseline-assets.json'
+    manifest=ROOT/'results/sota/preparation/baseline-assets.json'
+    manifest.parent.mkdir(parents=True,exist_ok=True)
     data=json.loads(manifest.read_text()) if manifest.exists() else {}
     historical=json.loads((ROOT/'results/baselines.json').read_text())['checkpoint_versions']
     revisions={name:historical[name]['revision'] for name in ['sdxl-inpaint','sdxl-turbo','brushnet']}
@@ -47,6 +48,6 @@ def main():
         partial.replace(path)
         data['lama']={'url':url,'path':str(path),'sha256':digest,'complete':True}
         manifest.write_text(json.dumps(data,indent=2)+'\n')
-    (ROOT/'results/BASELINE_ASSETS_COMPLETE').touch()
+    (ROOT/'results/sota/preparation/BASELINE_ASSETS_COMPLETE').touch()
 
 if __name__=='__main__': main()

@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SPLITS = ROOT / "data/splits/bridges-20261207.jsonl"
+SPLITS = ROOT / "data/sota/splits/bridges-20261207.jsonl"
 
 
 def file_sha256(path):
@@ -49,7 +49,7 @@ def evaluation_identity(options):
                 assets.extend([path] if path.is_file() else path.rglob("*"))
     settings["asset_sha256"] = {str(p.relative_to(ROOT) if p.is_relative_to(ROOT) else p):file_sha256(p)
                                 for p in sorted(set(assets)) if p.is_file() and ".cache" not in p.parts}
-    sources = list((ROOT / "src/bridges").glob("*.py")) + [ROOT / "src/eval.py", ROOT / "src/baselines/run.py"]
+    sources = list((ROOT / "src/sota").glob("*.py")) + [ROOT / "src/eval.py", ROOT / "src/baselines/run.py"]
     versions = {}
     for package in ["torch", "diffusers", "numpy", "pillow", "scikit-image", "lpips", "transformers"]:
         try:

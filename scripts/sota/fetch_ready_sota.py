@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 import subprocess
 from huggingface_hub import snapshot_download
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 
 def lbm():
     p=ROOT/'weights/lbm-relighting'
