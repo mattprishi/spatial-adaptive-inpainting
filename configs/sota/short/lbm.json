@@ -1,0 +1,21 @@
+{
+  "method": "lbm",
+  "size": 512,
+  "seed": 42,
+  "amp": true,
+  "sigma": 0.005,
+  "pixel_weight": 10.0,
+  "pretrained_task": "relighting; out-of-task transfer for watermark removal",
+  "pretrained_revision": "9bd5091f1768acac248528738c11c064cdc83b9c",
+  "updates": 1000,
+  "batch_size": 8,
+  "microbatch": 2,
+  "lr": 1e-05,
+  "ema": 0.0,
+  "val_every": 250,
+  "val_steps": 4,
+  "val_limit": 64,
+  "train_manifest": "data/prepared/phase2/mixed-train.jsonl",
+  "val_manifest": "data/prepared/phase2/mixed-val.jsonl",
+  "initialization_checkpoint": "weights/ready-wrapped/lbm.pt"
+}

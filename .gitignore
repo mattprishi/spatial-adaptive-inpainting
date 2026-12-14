@@ -7,3 +7,15 @@ runs/
 *.pt
 *.safetensors
 .DS_Store
+weights/
+vendor/
+artifacts/
+
+logs/
+.pytest_cache/
+*.partial
+.venv-download/
+
+.venv-report/
+results/sota/repeat/
+results/sota/preparation/

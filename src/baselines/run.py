@@ -53,7 +53,8 @@ def load_brushnet(checkpoint, base, dtype):
             path = hf_hub_download(BRUSHNET_REPO, f"{BRUSHNET_FOLDER}/{name}", repo_type="space")
         checkpoint = str(Path(path).parent)
     brushnet = BrushNetModel.from_pretrained(checkpoint, torch_dtype=dtype, use_safetensors=True)
-    kwargs = {"variant": "fp16"} if dtype == torch.float16 and base == BRUSHNET_BASE else {}
+    local_fp16 = (Path(base) / 'unet/diffusion_pytorch_model.fp16.safetensors').exists()
+    kwargs = {"variant": "fp16"} if dtype == torch.float16 and (base == BRUSHNET_BASE or local_fp16) else {}
     pipe = StableDiffusionBrushNetPipeline.from_pretrained(
         base, brushnet=brushnet, torch_dtype=dtype, low_cpu_mem_usage=False,
         safety_checker=None, requires_safety_checker=False, **kwargs,
@@ -218,3 +219,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
